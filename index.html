@@ -6,14 +6,12 @@
   <title>Gülen Sineklik | İstanbul Keşif &amp; Montaj ve Kargoyla Özel Üretim</title>
   <meta name="description" content="Gülen Sineklik: İstanbul içi yerinde keşif ve usta montajı, Türkiye geneline korumalı kargoyla ölçüye özel sineklik üretimi. Örnekli ölçü rehberi ve hızlı WhatsApp teklifi." />
   
-  <!-- Tarayıcı Sekme İkonu ve WhatsApp Paylaşım Kartı -->
   <link rel="icon" type="image/jpeg" href="./logo.jpeg" />
   <meta property="og:title" content="Gülen Sineklik | İstanbul Montaj &amp; Kargoyla Gönderim" />
   <meta property="og:description" content="Örnekli ölçü alma rehberi, görsel çeşit kataloğu ve çoklu pencere WhatsApp fiyat hesaplayıcı." />
   <meta property="og:image" content="./logo.jpeg" />
   <meta property="og:type" content="website" />
 
-  <!-- Yerel İşletme SEO Şeması -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -51,7 +49,7 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      padding-bottom: 72px; /* Mobil sabit bar için boşluk */
+      padding-bottom: 72px;
     }
     @media (min-width: 769px) {
       body { padding-bottom: 0; }
@@ -107,9 +105,9 @@
 
     .nav-links {
       display: flex;
-      gap: 20px;
+      gap: 18px;
       flex-wrap: wrap;
-      font-size: 0.94rem;
+      font-size: 0.93rem;
       font-weight: 600;
       color: var(--muted);
     }
@@ -200,7 +198,7 @@
     }
     .trust-pill span { display: block; font-size: 0.77rem; color: var(--muted); font-weight: 500; }
 
-    .hero-media, .card, .example-box, .calc-form, .basket-box, .shipping-media, .faq-item {
+    .hero-media, .card, .example-box, .calc-form, .basket-box, .shipping-media, .faq-item, .review-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
@@ -346,10 +344,90 @@
     .basket-total { display: flex; justify-content: space-between; font-size: 1.1rem; font-weight: 800; margin-bottom: 8px; }
     .btn-remove { background: transparent; border: 0; color: #dc2626; font-weight: 800; font-size: 1.2rem; cursor: pointer; }
 
-    /* KARGO & SSS */
+    /* KARGO */
     .shipping-section { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
     .shipping-media img { width: 100%; height: 360px; object-fit: cover; }
 
+    /* MÜŞTERİ YORUMLARI (TESTIMONIALS) */
+    .review-card {
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+    }
+    .review-photo {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-bottom: 1px solid var(--border);
+    }
+    .review-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      flex: 1;
+    }
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .reviewer {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      font-weight: 800;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .reviewer-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--text);
+      line-height: 1.2;
+    }
+    .reviewer-loc {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .stars {
+      color: #f59e0b;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+    }
+    .review-text {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.55;
+      flex: 1;
+    }
+    .review-tag {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #f8fbf9;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 10px;
+      font-size: 0.79rem;
+      color: var(--primary);
+      font-weight: 600;
+    }
+
+    /* SSS */
     .faq-list { display: grid; gap: 12px; max-width: 840px; margin: 0 auto; }
     .faq-btn {
       width: 100%;
@@ -394,9 +472,7 @@
     }
 
     /* MOBİL SABİT ALT BAR */
-    .mobile-bar {
-      display: none;
-    }
+    .mobile-bar { display: none; }
     @media (max-width: 768px) {
       .mobile-bar {
         position: fixed;
@@ -438,7 +514,7 @@
         <a href="#cesitler">Çeşitler</a>
         <a href="#olcu-rehberi">Örnekli Ölçü</a>
         <a href="#teklif">Sepet &amp; Fiyat</a>
-        <a href="#kargo">Kargo</a>
+        <a href="#yorumlar">Müşteri Yorumları</a>
         <a href="#sss">SSS</a>
       </nav>
       <a class="btn btn-whatsapp" href="https://wa.me/905354553876" target="_blank" rel="noopener">0535 455 38 76</a>
@@ -749,6 +825,91 @@
       </div>
     </section>
 
+    <!-- MÜŞTERİ YORUMLARI -->
+    <section id="yorumlar">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge" style="margin-bottom:8px;">Müşteri Deneyimleri</span>
+          <h2>Evlerden Gelen Fotoğraflar &amp; Yorumlar</h2>
+          <p class="section-sub">İstanbul içi usta montajı ve şehir dışı kargolu gönderimlerimizden örnek geri bildirimler.</p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Yorum 1: Kedi Teli -->
+          <article class="review-card">
+            <img class="review-photo" src="./yorum-kedi.jpeg" alt="Ev penceresinde kedi teli sinekliği kontrol eden sarman kedi" loading="lazy" onerror="this.src='./kedi-teli.jpeg'" />
+            <div class="review-body">
+              <div class="review-top">
+                <div class="reviewer">
+                  <div class="avatar">SK</div>
+                  <div>
+                    <div class="reviewer-name">Selin K.</div>
+                    <div class="reviewer-loc">Kadıköy, İstanbul</div>
+                  </div>
+                </div>
+                <div class="stars" aria-label="5 yıldız">★★★★★</div>
+              </div>
+              <p class="review-text">
+                “Sarman kedimiz yüzünden yazın cam açamıyorduk, normal tülü iki günde yırtmıştı. Usta gelip ölçü aldı, kilitli kedi teli taktı. İki aydır tırmanmaya çalışsa da banamısın demiyor, işçilik tertemiz.”
+              </p>
+              <div class="review-tag">
+                <span>Kedi Teli Sineklik (3 Pencere)</span>
+                <span>Yerinde Montaj</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Yorum 2: Balkon Pileli -->
+          <article class="review-card">
+            <img class="review-photo" src="./yorum-balkon.jpeg" alt="Apartman balkon kapısına monte edilmiş antrasit pileli sineklik" loading="lazy" onerror="this.src='./pileli.jpeg'" />
+            <div class="review-body">
+              <div class="review-top">
+                <div class="reviewer">
+                  <div class="avatar">MD</div>
+                  <div>
+                    <div class="reviewer-name">Murat D.</div>
+                    <div class="reviewer-loc">Ümraniye, İstanbul</div>
+                  </div>
+                </div>
+                <div class="stars" aria-label="5 yıldız">★★★★★</div>
+              </div>
+              <p class="review-text">
+                “Balkon kapısında dışarıda panjur rayı olduğu için çoğu yer olmaz demişti. İnce seri antrasit pileli profille tam araya oturttular. Söz verdikleri saatte gelip toz bırakmadan takıp gittiler.”
+              </p>
+              <div class="review-tag">
+                <span>Antrasit Pileli Kapı</span>
+                <span>Yerinde Montaj</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Yorum 3: Kargolu Sipariş -->
+          <article class="review-card">
+            <img class="review-photo" src="./yorum-kargo.jpeg" alt="Karton kutusundan yeni çıkmış köşe korumalı beyaz sineklik çerçevesi" loading="lazy" onerror="this.src='./kargo.jpeg'" />
+            <div class="review-body">
+              <div class="review-top">
+                <div class="reviewer">
+                  <div class="avatar">HA</div>
+                  <div>
+                    <div class="reviewer-name">Hakan A.</div>
+                    <div class="reviewer-loc">Çankaya, Ankara (Kargo)</div>
+                  </div>
+                </div>
+                <div class="stars" aria-label="5 yıldız">★★★★★</div>
+              </div>
+              <p class="review-text">
+                “İlk başta ölçüyü yanlış alırım diye çekindim ama WhatsApp’tan metreyle fotoğraf attım, sağ olsun usta mermer payını bile uyardı. Köşe köpüklü sağlam kutuda çiziksiz geldi, şarjlıyla 10 dakikada taktım.”
+              </p>
+              <div class="review-tag">
+                <span>Menteşeli Sineklik (4 Adet)</span>
+                <span>Kargoyla Gönderim</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- SSS -->
     <section id="sss">
       <div class="container">
@@ -989,7 +1150,7 @@
       const qty = Math.max(1, Number(qtyInput.value) || 1);
       const rate = Number(typeSelect.selectedOptions[0].dataset.rate || 1850);
       const model = modelSelect.value;
-      const areaEach = Math.max(0.5, (w / 100) * (h / 100)); // 0.5 m² alt limit koruması
+      const areaEach = Math.max(0.5, (w / 100) * (h / 100));
       const discount = model === "kargo" ? 0.88 : 1;
       const price = Math.round(areaEach * qty * rate * discount);
 
