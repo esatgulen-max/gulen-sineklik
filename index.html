@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gülen Sineklik | İstanbul Keşif &amp; Montaj ve Kargoyla Özel Üretim</title>
-  <meta name="description" content="Gülen Sineklik: İstanbul içi yerinde keşif ve usta montajı, Türkiye geneline korumalı kargoyla ölçüye özel sineklik üretimi. Örnekli ölçü rehberi ve hızlı WhatsApp teklifi." />
+  <meta name="description" content="Gülen Sineklik: İstanbul içi yerinde keşif, montaj ve tül tamiri; Türkiye geneline korumalı kargoyla ölçüye özel sineklik üretimi. Usta sihirbazı ve örnekli ölçü rehberi." />
   
   <link rel="icon" type="image/jpeg" href="./logo.jpeg" />
   <meta property="og:title" content="Gülen Sineklik | İstanbul Montaj &amp; Kargoyla Gönderim" />
-  <meta property="og:description" content="Örnekli ölçü alma rehberi, görsel çeşit kataloğu ve çoklu pencere WhatsApp fiyat hesaplayıcı." />
+  <meta property="og:description" content="Pencereme hangisi uyar sihirbazı, örnekli ölçü alma rehberi ve çoklu pencere WhatsApp fiyat hesaplayıcı." />
   <meta property="og:image" content="./logo.jpeg" />
   <meta property="og:type" content="website" />
 
@@ -20,7 +20,7 @@
     "image": "./logo.jpeg",
     "telephone": "+905354553876",
     "areaServed": ["İstanbul", "Türkiye"],
-    "description": "İstanbul yerinde keşif ve sineklik montajı; Türkiye geneline ölçüye özel korumalı kargoyla pileli, menteşeli, sürgülü ve kedi teli sineklik üretimi."
+    "description": "İstanbul yerinde keşif, sineklik montajı ve tül değişimi; Türkiye geneline ölçüye özel korumalı kargoyla pileli, menteşeli, sürgülü ve kedi teli sineklik üretimi."
   }
   </script>
 
@@ -58,6 +58,17 @@
     img { max-width: 100%; display: block; }
     a { color: inherit; text-decoration: none; }
     .container { width: min(1160px, 92%); margin: 0 auto; }
+
+    /* ÜST DUYURU ŞERİDİ */
+    .top-bar {
+      background: #0f2d1a;
+      color: #d9eee1;
+      font-size: 0.83rem;
+      padding: 8px 0;
+      text-align: center;
+      font-weight: 600;
+    }
+    .top-bar strong { color: #fff; }
 
     /* HEADER & LOGO */
     header {
@@ -105,9 +116,9 @@
 
     .nav-links {
       display: flex;
-      gap: 18px;
+      gap: 16px;
       flex-wrap: wrap;
-      font-size: 0.93rem;
+      font-size: 0.92rem;
       font-weight: 600;
       color: var(--muted);
     }
@@ -198,7 +209,7 @@
     }
     .trust-pill span { display: block; font-size: 0.77rem; color: var(--muted); font-weight: 500; }
 
-    .hero-media, .card, .example-box, .calc-form, .basket-box, .shipping-media, .faq-item, .review-card {
+    .hero-media, .card, .example-box, .calc-form, .basket-box, .shipping-media, .faq-item, .review-card, .wizard-box, .repair-banner, .box-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
@@ -216,7 +227,70 @@
       border-top: 1px solid var(--border);
     }
 
-    /* ÇEŞİTLER */
+    /* USTA KARAR SİHİRBAZI */
+    .wizard-box {
+      padding: 26px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 24px;
+      align-items: center;
+    }
+    .wizard-questions {
+      display: grid;
+      gap: 14px;
+    }
+    .wiz-group {
+      background: #f9fbfa;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .wiz-label {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+      display: block;
+    }
+    .wiz-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .wiz-chip {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--muted);
+      padding: 7px 12px;
+      border-radius: 9px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .wiz-chip.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+    .wizard-result {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .wizard-result h3 { margin: 0; color: var(--primary); font-size: 1.25rem; }
+    .wizard-note {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* ÇEŞİTLER & TAMİR BANNER */
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
     .card { border-radius: var(--radius); display: flex; flex-direction: column; }
     .card img { width: 100%; height: 210px; object-fit: cover; border-bottom: 1px solid var(--border); }
@@ -231,6 +305,19 @@
       display: flex;
       justify-content: space-between;
     }
+
+    .repair-banner {
+      margin-top: 24px;
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: #f9fbfa;
+    }
+    .repair-banner h3 { margin: 0 0 4px; color: var(--primary); font-size: 1.1rem; }
+    .repair-banner p { margin: 0; color: var(--muted); font-size: 0.92rem; }
 
     /* ÖLÇÜ REHBERİ */
     .guide-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
@@ -310,18 +397,7 @@
       color: var(--text);
       background: #fff;
     }
-    .toggle-label {
-      flex-direction: row;
-      align-items: center;
-      gap: 10px;
-      background: #f0faf4;
-      border: 1px solid #bbf7d0;
-      padding: 11px;
-      border-radius: 10px;
-      cursor: pointer;
-      margin-top: auto;
-    }
-    .toggle-label input { width: auto; }
+    .hidden-feature { display: none !important; }
 
     .basket-items {
       max-height: 260px;
@@ -344,11 +420,32 @@
     .basket-total { display: flex; justify-content: space-between; font-size: 1.1rem; font-weight: 800; margin-bottom: 8px; }
     .btn-remove { background: transparent; border: 0; color: #dc2626; font-weight: 800; font-size: 1.2rem; cursor: pointer; }
 
-    /* KARGO */
+    /* KARGO VE KUTU İÇERİĞİ */
     .shipping-section { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
     .shipping-media img { width: 100%; height: 360px; object-fit: cover; }
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .box-card {
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+    .box-card strong {
+      display: block;
+      color: var(--primary);
+      margin-bottom: 6px;
+      font-size: 1rem;
+    }
+    .box-card p {
+      margin: 0;
+      font-size: 0.89rem;
+      color: var(--muted);
+    }
 
-    /* MÜŞTERİ YORUMLARI (TESTIMONIALS) */
+    /* MÜŞTERİ YORUMLARI */
     .review-card {
       border-radius: var(--radius);
       display: flex;
@@ -373,11 +470,7 @@
       justify-content: space-between;
       gap: 10px;
     }
-    .reviewer {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
+    .reviewer { display: flex; align-items: center; gap: 10px; }
     .avatar {
       width: 40px;
       height: 40px;
@@ -392,28 +485,10 @@
       justify-content: center;
       flex-shrink: 0;
     }
-    .reviewer-name {
-      font-weight: 700;
-      font-size: 0.95rem;
-      color: var(--text);
-      line-height: 1.2;
-    }
-    .reviewer-loc {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-    .stars {
-      color: #f59e0b;
-      font-size: 0.95rem;
-      letter-spacing: 1px;
-    }
-    .review-text {
-      margin: 0;
-      font-size: 0.92rem;
-      color: var(--muted);
-      line-height: 1.55;
-      flex: 1;
-    }
+    .reviewer-name { font-weight: 700; font-size: 0.95rem; color: var(--text); line-height: 1.2; }
+    .reviewer-loc { font-size: 0.78rem; color: var(--muted); }
+    .stars { color: #f59e0b; font-size: 0.95rem; letter-spacing: 1px; }
+    .review-text { margin: 0; font-size: 0.92rem; color: var(--muted); line-height: 1.55; flex: 1; }
     .review-tag {
       display: inline-flex;
       align-items: center;
@@ -492,7 +567,7 @@
     }
 
     @media (max-width: 920px) {
-      .hero-grid, .grid-3, .guide-tabs, .example-box, .calc-container, .shipping-section, .form-row, .trust-strip, .footer-grid {
+      .hero-grid, .grid-3, .guide-tabs, .example-box, .calc-container, .shipping-section, .form-row, .trust-strip, .footer-grid, .wizard-box, .process-grid {
         grid-template-columns: 1fr;
       }
       .nav-links { display: none; }
@@ -501,6 +576,10 @@
   </style>
 </head>
 <body>
+  <div class="top-bar">
+    <strong>Atölyeden Doğrudan Üretim:</strong> Kedi Güvenlik Sinekliklerinde ve 4+ Pencere Toplu Siparişlerde Özel Fiyat Avantajı
+  </div>
+
   <header>
     <div class="container nav">
       <a class="brand" href="#">
@@ -511,10 +590,11 @@
         </div>
       </a>
       <nav class="nav-links" aria-label="Ana Menü">
+        <a href="#sihirbaz">Hangisi Uygun?</a>
         <a href="#cesitler">Çeşitler</a>
         <a href="#olcu-rehberi">Örnekli Ölçü</a>
         <a href="#teklif">Sepet &amp; Fiyat</a>
-        <a href="#yorumlar">Müşteri Yorumları</a>
+        <a href="#yorumlar">Yorumlar</a>
         <a href="#sss">SSS</a>
       </nav>
       <a class="btn btn-whatsapp" href="https://wa.me/905354553876" target="_blank" rel="noopener">0535 455 38 76</a>
@@ -529,7 +609,7 @@
           <span class="badge">Usta İşçiliği • İstanbul Keşif &amp; Montaj • Kargoyla Gönderim</span>
           <h1>Pencerenize Tam Uyumlu Sineklik Çözümleri</h1>
           <p class="lead">
-            İstanbul’da yerinde keşif ve temiz montaj; şehir dışında veya kendi takmak isteyenlere korumalı kargoyla özel üretim. Hiç ölçü bilmeyenler için örnekli rehber ve WhatsApp fotoğraflı teyit desteği.
+            İstanbul’da yerinde keşif, temiz montaj ve tül yenileme; diğer illerde veya kendi takmak isteyenlere korumalı kargoyla özel üretim. Hiç ölçü bilmeyenler için örnekli rehber ve fotoğraflı teyit desteği.
           </p>
 
           <div class="mode-switch" role="group" aria-label="Hizmet modeli seçimi">
@@ -539,13 +619,13 @@
 
           <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:18px;">
             <a class="btn btn-primary" href="#teklif">Fiyat Hesapla &amp; Sepete Ekle</a>
-            <a class="btn btn-outline" href="#olcu-rehberi">Örnekle Ölçü Nasıl Alınır?</a>
+            <a class="btn btn-outline" href="#sihirbaz">Pencereme Hangisi Olur?</a>
           </div>
 
           <div class="trust-strip">
-            <div class="trust-pill">Fotoğraflı Teyit<span>Üretim öncesi ölçü kontrolü</span></div>
-            <div class="trust-pill">Renk Seçenekleri<span>Beyaz, Antrasit, Altın Meşe</span></div>
-            <div class="trust-pill">Doğrudan Usta<span>Aracısız atölye üretimi</span></div>
+            <div class="trust-pill">Fotoğraflı Teyit<span>Kesim öncesi usta kontrolü</span></div>
+            <div class="trust-pill">3 Tül Seçeneği<span>Standart, Pet ve Çelik Kedi Teli</span></div>
+            <div class="trust-pill">Doğrudan Atölye<span>Aracısız temiz işçilik</span></div>
           </div>
         </div>
 
@@ -559,12 +639,61 @@
       </div>
     </section>
 
+    <!-- 15 SANİYELİK USTA KARAR SİHİRBAZI -->
+    <section id="sihirbaz">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge" style="margin-bottom:8px;">15 Saniyede Doğru Model</span>
+          <h2>Pencereme Hangi Sineklik Uygun?</h2>
+          <p class="section-sub">Aşağıdaki 3 soruyu işaretleyin; ustanızın pencere yapınıza göre en doğru model ve tül tavsiyesini görün.</p>
+        </div>
+
+        <div class="wizard-box">
+          <div class="wizard-questions">
+            <div class="wiz-group">
+              <span class="wiz-label">1. Uygulanacak alan hangisi?</span>
+              <div class="wiz-options" data-q="area">
+                <button type="button" class="wiz-chip active" data-val="pencere">Standart Pencere</button>
+                <button type="button" class="wiz-chip" data-val="balkon">Balkon Kapısı</button>
+                <button type="button" class="wiz-chip" data-val="surme">Geniş Sürme Kapı / Cam</button>
+              </div>
+            </div>
+
+            <div class="wiz-group">
+              <span class="wiz-label">2. Dışarıda panjur rayı veya demir korkuluk var mı?</span>
+              <div class="wiz-options" data-q="shutter">
+                <button type="button" class="wiz-chip active" data-val="yok">Hayır, Dış Önü Açık</button>
+                <button type="button" class="wiz-chip" data-val="var">Evet, Panjur / Korkuluk Var</button>
+              </div>
+            </div>
+
+            <div class="wiz-group">
+              <span class="wiz-label">3. Evde kedi veya tülü zorlayacak evcil hayvan var mı?</span>
+              <div class="wiz-options" data-q="pet">
+                <button type="button" class="wiz-chip active" data-val="yok">Hayır, Sadece Sinek/Böcek İçin</button>
+                <button type="button" class="wiz-chip" data-val="var">Evet, Kedi Güvenliği Önemli</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="wizard-result">
+            <span class="badge" style="margin:0; width:fit-content; background:#fff;">Usta Tavsiyesi</span>
+            <h3 id="wizTitle">Pileli veya Menteşeli Sineklik (Standart Tül)</h3>
+            <p class="wizard-note" id="wizDesc">
+              Dış cepheniz açık olduğu için hem ekonomik menteşeli modeli hem de açılırken yer kaplamayan pileli modeli rahatlıkla kullanabilirsiniz.
+            </p>
+            <button type="button" class="btn btn-primary" id="applyWizardBtn">Bu Tavsiyeyi Hesaplayıcıya Seç</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- SİNEKLİK ÇEŞİTLERİ -->
     <section id="cesitler">
       <div class="container">
         <div class="section-header">
           <h2>Görsel Referanslı Sineklik Çeşitleri</h2>
-          <p class="section-sub">Evinizin pencere yapısına, balkon kapısına veya evcil hayvan güvenliğine göre en doğru modeli seçin.</p>
+          <p class="section-sub">Evinizin pencere yapısına, balkon kapısına veya evcil hayvan güvenliğine göre tüm modellerimiz.</p>
         </div>
 
         <div class="grid-3">
@@ -593,7 +722,7 @@
             <div class="card-body">
               <span class="badge" style="margin-bottom:6px; width:fit-content;">Raylı Sistem</span>
               <h3>Sürgülü Sineklik</h3>
-              <p>Özel rayı üzerinde sağa-sola kayarak çalışır; sürme doğramalar ve Fransız balkonlarla tam uyumludur.</p>
+              <p>Özel rayı üzerinde sağa-sola kayarak çalışır; sürme doğramalar ve Fransız balkonlarla uyumludur.</p>
               <div class="card-meta"><span>Önerilen Alan</span><strong>Sürme Cam &amp; Teras</strong></div>
             </div>
           </article>
@@ -603,7 +732,7 @@
             <div class="card-body">
               <span class="badge" style="margin-bottom:6px; width:fit-content;">Patili Dostlara Özel</span>
               <h3>Kedi Teli Sineklik</h3>
-              <p>Tırmalama ve yaslanmaya karşı yüksek mukavemetli özel örgü tel ve emniyet kilidiyle üretilir.</p>
+              <p>Tırmalama ve yüklenmeye karşı yüksek mukavemetli özel örgü tel ve emniyet kilidiyle üretilir.</p>
               <div class="card-meta"><span>Önerilen Alan</span><strong>Evcil Hayvanlı Evler</strong></div>
             </div>
           </article>
@@ -612,8 +741,8 @@
             <img src="./ic-dis-olcu.jpeg" alt="Stor ve özel kasa içi sineklik çözümleri" loading="lazy" onerror="this.src='./olcu.jpeg'" />
             <div class="card-body">
               <span class="badge" style="margin-bottom:6px; width:fit-content;">Panjur &amp; Dar Kasa</span>
-              <h3>Stor &amp; Özel Kesim Sineklik</h3>
-              <p>Yukarı kutusuna sarılan stor modeller veya panjur arası dar boşluklara uygun ince profil çözümleri.</p>
+              <h3>Stor &amp; İnce Seri Sineklik</h3>
+              <p>Yukarı kutusuna sarılan stor modeller veya panjur arası dar boşluklara sığan ince profil çözümleri.</p>
               <div class="card-meta"><span>Önerilen Alan</span><strong>Panjurlu Doğramalar</strong></div>
             </div>
           </article>
@@ -627,6 +756,17 @@
               <div class="card-meta"><span>Önerilen Alan</span><strong>Kendin Tak (Tüm Türkiye)</strong></div>
             </div>
           </article>
+        </div>
+
+        <!-- İSTANBUL İÇİ TAMİR & TÜL DEĞİŞİMİ KARTI -->
+        <div class="repair-banner">
+          <div>
+            <h3>İstanbul İçi Sineklik Tamiri &amp; Tül Değişimi</h3>
+            <p>Evinizdeki mevcut alüminyum çerçeveler sağlamsa sıfır sineklik parası ödemeyin; yırtılan tül, kopan pile ipi veya kırılan menteşe/kilit yenilemesi için fotoğraf gönderin.</p>
+          </div>
+          <a class="btn btn-outline" href="https://wa.me/905354553876?text=Merhaba%20G%C3%BClen%20Sineklik%2C%20evimdeki%20mevcut%20sineklikler%20i%C3%A7in%20tamir%20%2F%20t%C3%BCl%20de%C4%9Fi%C5%9Fimi%20fiyat%C4%B1%20almak%20istiyorum." target="_blank" rel="noopener">
+            Tamir Fiyatı Sor
+          </a>
         </div>
       </div>
     </section>
@@ -709,7 +849,7 @@
       <div class="container">
         <div class="section-header">
           <h2>Çoklu Pencere Sepeti &amp; Ön Teklif Hesaplayıcı</h2>
-          <p class="section-sub">Evdeki tüm pencereleri oda ismi ve profil rengiyle sepete ekleyin; tek tıkla düzenli liste olarak WhatsApp’tan gönderin.</p>
+          <p class="section-sub">Model, tül kalitesi ve profil rengini seçerek pencerelerinizi sepete ekleyin; tek tıkla düzenli liste olarak WhatsApp’tan gönderin.</p>
         </div>
 
         <div class="calc-container">
@@ -727,22 +867,44 @@
             </div>
 
             <div class="form-row">
-              <label>Sineklik Çeşidi
+              <label>Sineklik Modeli
                 <select id="typeSelect">
-                  <option value="pileli" data-rate="1850">Pileli Sineklik</option>
+                  <option value="pileli" data-rate="1850">Pileli (Plise) Sineklik</option>
                   <option value="menteseli" data-rate="1350">Menteşeli Sineklik</option>
                   <option value="surgulu" data-rate="1750">Sürgülü Sineklik</option>
-                  <option value="kedi" data-rate="2100">Kedi Teli Sineklik</option>
                   <option value="stor" data-rate="1900">Stor Sineklik</option>
                 </select>
               </label>
+              <label>Tül Kalitesi
+                <select id="meshSelect">
+                  <option value="Standart Tül" data-mult="1">Standart Fiberglass Tül</option>
+                  <option value="Pet Kedi Tülü" data-mult="1.22">Yırtılmaz Pet Tül (Kedi Dostu)</option>
+                  <option value="Çelik/Alüminyum Kedi Teli + Kilit" data-mult="1.45">Çelik/Alüminyum Kedi Teli + Emniyet Kilidi</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="form-row">
               <label>Profil (Çerçeve) Rengi
                 <select id="colorSelect">
                   <option value="Beyaz">Beyaz</option>
                   <option value="Antrasit Gri">Antrasit Gri</option>
                   <option value="Altın Meşe (Ahşap)">Altın Meşe (Ahşap)</option>
                   <option value="Kahverengi">Kahverengi</option>
-                  <option value="Diğer / Bilmiyorum">Diğer / Fotoğrafta Belli</option>
+                  <option value="Fotoğrafta Belli">Diğer / Fotoğrafta Belli</option>
+                </select>
+              </label>
+              <label>Adet
+                <input type="number" id="qtyInput" min="1" max="50" value="1" />
+              </label>
+            </div>
+
+            <!-- İLERİDE BANTLI MONTAJ AÇILDIĞINDA OTOMATİK GÖRÜNECEK SATIR (ŞU AN GİZLİ) -->
+            <div class="form-row hidden-feature" id="mountOptionRow">
+              <label style="grid-column: 1 / -1;">Montaj Tipi (Kargo Siparişleri)
+                <select id="mountSelect">
+                  <option value="Vidalı Montaj" data-extra="0">Vidalı Montaj (Standart Vida &amp; Kapak Seti Dahil)</option>
+                  <option value="Delmeden Bantlı Montaj" data-extra="180">Delmeden Çift Taraflı Akrilik Bantlı (Kiracı Dostu)</option>
                 </select>
               </label>
             </div>
@@ -753,16 +915,6 @@
               </label>
               <label>Boy (cm)
                 <input type="number" id="heightCm" min="20" max="350" value="120" />
-              </label>
-            </div>
-
-            <div class="form-row">
-              <label>Adet
-                <input type="number" id="qtyInput" min="1" max="50" value="1" />
-              </label>
-              <label class="toggle-label">
-                <input type="checkbox" id="petCheck" />
-                <span>Evde kedi var (Kedi Teli seç)</span>
               </label>
             </div>
 
@@ -804,23 +956,41 @@
       </div>
     </section>
 
-    <!-- KARGO -->
+    <!-- KARGO VE KUTU İÇERİĞİ -->
     <section id="kargo">
-      <div class="container shipping-section">
-        <div>
-          <span class="badge">Korumalı Ambalaj</span>
-          <h2>Kargoyla Gönderimde Hasarsız Teslimat</h2>
-          <p class="lead" style="margin-bottom:14px;">
-            Ölçüsünü gönderdiğiniz sineklikler atölyemizde hazırlanır, köşe koruyucu destekler ve kalın karton muhafazayla paketlenir.
-          </p>
-          <ul style="margin:0; padding-left:18px; color:var(--muted); font-size:0.95rem;">
-            <li>Üretim öncesi WhatsApp üzerinden fotoğraf ve ölçü kontrolü yapılır.</li>
-            <li>Montaj vidaları/klipsleri kutu içeriğine eklenir.</li>
-            <li>Kurulum sırasında takıldığınız noktada telefon/görüntülü tarif desteği verilir.</li>
-          </ul>
+      <div class="container">
+        <div class="shipping-section">
+          <div>
+            <span class="badge">Korumalı Ambalaj &amp; Tam Takım</span>
+            <h2>Kargoyla Gönderimde Kutudan Ne Çıkıyor?</h2>
+            <p class="lead" style="margin-bottom:14px;">
+              Ölçüsünü gönderdiğiniz sineklikler kargoda eğilme riskine karşı boyuta göre kurulu veya 4 köşe takozu geçmeli (2 dakikada birleşen) yapıda hazırlanır.
+            </p>
+            <ul style="margin:0; padding-left:18px; color:var(--muted); font-size:0.95rem;">
+              <li><strong>Ölçüye göre kesilmiş alüminyum profiller</strong> ve gerilmiş/hazır tül mekanizması.</li>
+              <li><strong>4 adet sağlam köşe birleştirme takozu</strong> ve menteşe/tutamak aparatları.</li>
+              <li><strong>Paslanmaz montaj vidaları</strong>, vida gizleme kapakları ve kedi teli seçildiyse emniyet mandalı.</li>
+              <li>Kurulum sırasında takıldığınız noktada <strong>WhatsApp görüntülü usta desteği</strong>.</li>
+            </ul>
+          </div>
+          <div class="shipping-media">
+            <img src="./kargo.jpeg" alt="Kargoya hazır korumalı paketlenmiş alüminyum sineklikler" loading="lazy" />
+          </div>
         </div>
-        <div class="shipping-media">
-          <img src="./kargo.jpeg" alt="Kargoya hazır korumalı paketlenmiş alüminyum sineklikler" loading="lazy" />
+
+        <div class="process-grid">
+          <div class="box-card">
+            <strong>1. Fotoğraflı Ölçü Onayı</strong>
+            <p>Siparişiniz kesime girmeden önce pencere fotoğrafı ve metre ölçünüz ustanız tarafından kontrol edilir.</p>
+          </div>
+          <div class="box-card">
+            <strong>2. Atölyede Özel Kesim</strong>
+            <p>Onaylanan ölçülerde genellikle 2–3 iş günü içinde alüminyum profil ve seçtiğiniz tül kalitesiyle üretilir.</p>
+          </div>
+          <div class="box-card">
+            <strong>3. Köşe Korumalı Kargo</strong>
+            <p>Darbe emici köşe süngerleri ve sert karton muhafazayla paketlenip kargo takip numarası paylaşılır.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -835,7 +1005,6 @@
         </div>
 
         <div class="grid-3">
-          <!-- Yorum 1: Kedi Teli -->
           <article class="review-card">
             <img class="review-photo" src="./yorum-kedi.jpeg" alt="Ev penceresinde kedi teli sinekliği kontrol eden sarman kedi" loading="lazy" onerror="this.src='./kedi-teli.jpeg'" />
             <div class="review-body">
@@ -850,16 +1019,15 @@
                 <div class="stars" aria-label="5 yıldız">★★★★★</div>
               </div>
               <p class="review-text">
-                “Sarman kedimiz yüzünden yazın cam açamıyorduk, normal tülü iki günde yırtmıştı. Usta gelip ölçü aldı, kilitli kedi teli taktı. İki aydır tırmanmaya çalışsa da banamısın demiyor, işçilik tertemiz.”
+                “Sarman kedimiz yüzünden yazın cam açamıyorduk, normal tülü iki günde yırtmıştı. Usta gelip ölçü aldı, kilitli menteşeli kedi teli taktı. İki aydır tırmanmaya çalışsa da esneme bile yok.”
               </p>
               <div class="review-tag">
-                <span>Kedi Teli Sineklik (3 Pencere)</span>
+                <span>Kilitli Kedi Teli (3 Pencere)</span>
                 <span>Yerinde Montaj</span>
               </div>
             </div>
           </article>
 
-          <!-- Yorum 2: Balkon Pileli -->
           <article class="review-card">
             <img class="review-photo" src="./yorum-balkon.jpeg" alt="Apartman balkon kapısına monte edilmiş antrasit pileli sineklik" loading="lazy" onerror="this.src='./pileli.jpeg'" />
             <div class="review-body">
@@ -874,7 +1042,7 @@
                 <div class="stars" aria-label="5 yıldız">★★★★★</div>
               </div>
               <p class="review-text">
-                “Balkon kapısında dışarıda panjur rayı olduğu için çoğu yer olmaz demişti. İnce seri antrasit pileli profille tam araya oturttular. Söz verdikleri saatte gelip toz bırakmadan takıp gittiler.”
+                “Balkon kapısında dışarıda panjur rayı olduğu için çoğu yer sığmaz demişti. İnce seri antrasit pileli profille tam araya oturttular. Söz verdikleri saatte gelip tertemiz takıp gittiler.”
               </p>
               <div class="review-tag">
                 <span>Antrasit Pileli Kapı</span>
@@ -883,7 +1051,6 @@
             </div>
           </article>
 
-          <!-- Yorum 3: Kargolu Sipariş -->
           <article class="review-card">
             <img class="review-photo" src="./yorum-kargo.jpeg" alt="Karton kutusundan yeni çıkmış köşe korumalı beyaz sineklik çerçevesi" loading="lazy" onerror="this.src='./kargo.jpeg'" />
             <div class="review-body">
@@ -898,7 +1065,7 @@
                 <div class="stars" aria-label="5 yıldız">★★★★★</div>
               </div>
               <p class="review-text">
-                “İlk başta ölçüyü yanlış alırım diye çekindim ama WhatsApp’tan metreyle fotoğraf attım, sağ olsun usta mermer payını bile uyardı. Köşe köpüklü sağlam kutuda çiziksiz geldi, şarjlıyla 10 dakikada taktım.”
+                “İlk başta ölçüyü yanlış alırım diye çekindim ama WhatsApp’tan metreyle fotoğraf attım, usta mermer payını bile uyardı. Köşe köpüklü sağlam kutuda çiziksiz geldi, vidalarıyla 10 dakikada taktım.”
               </p>
               <div class="review-tag">
                 <span>Menteşeli Sineklik (4 Adet)</span>
@@ -915,7 +1082,7 @@
       <div class="container">
         <div class="section-header">
           <h2>Sıkça Sorulan Sorular</h2>
-          <p class="section-sub">Keşif, ölçü doğrulama, kedi teli ve kargo süreciyle ilgili en çok sorulanlar.</p>
+          <p class="section-sub">Keşif, ölçü doğrulama, kedi güvenliği ve kargo süreciyle ilgili en çok sorulanlar.</p>
         </div>
 
         <div class="faq-list">
@@ -924,7 +1091,16 @@
               <span>Şu anda hangi bölgelerde montaj yapıyorsunuz?</span><span>−</span>
             </button>
             <div class="faq-panel">
-              Yerinde ölçü, keşif ve montaj hizmetimiz şimdilik <strong>İstanbul</strong> genelindedir. Diğer iller için ölçüyü sizin aldığınız kargoyla gönderim modelimiz aktiftir.
+              Yerinde ölçü, keşif, sıfır montaj ve tül yenileme hizmetimiz şimdilik <strong>İstanbul</strong> genelindedir. Diğer iller için ölçüyü sizin aldığınız kargoyla gönderim modelimiz aktiftir.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>Kedili evler için pileli mi yoksa menteşeli kedi teli mi daha güvenli?</span><span>+</span>
+            </button>
+            <div class="faq-panel">
+              Hareketli ve tırmanmayı seven kedilerde ilk tavsiyemiz <strong>emniyet kilitli menteşeli çelik/alüminyum kedi sinekliğidir</strong>. Panjur nedeniyle menteşeli açılamayan yerlerde ise pet tüllü pileli seçenekleri değerlendiriyoruz.
             </div>
           </div>
 
@@ -939,19 +1115,10 @@
 
           <div class="faq-item">
             <button type="button" class="faq-btn" aria-expanded="false">
-              <span>Kedi teli normal sineklik tülünden farklı mı?</span><span>+</span>
-            </button>
-            <div class="faq-panel">
-              Evet. Standart fiberglas tül yerine yırtılmaya ve tırnak takılmasına karşı güçlendirilmiş kalın örgü tel kullanılır; evcil hayvan güvenliği için kilit/mandal detayıyla desteklenir.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-btn" aria-expanded="false">
               <span>Kargoyla gelen sinekliği kendim takabilir miyim?</span><span>+</span>
             </button>
             <div class="faq-panel">
-              Evet. Çerçeve hazır veya köşe bağlantıları pratik şekilde gönderilir; şarjlı matkap ya da yıldız tornavidayla birkaç vida atarak pencere kasasına kolayca sabitleyebilirsiniz.
+              Evet. Küçük pencereler kurulu, büyük kapı sineklikleri ise kargoda eğilmemesi için köşe takozları geçmeli olarak gönderilir. Kutudan çıkan vidalarla şarjlı matkap veya yıldız tornavida kullanarak pencere kasasına kolayca sabitleyebilirsiniz.
             </div>
           </div>
 
@@ -994,8 +1161,94 @@
   </div>
 
   <script>
+    // =========================================================================
+    // ÖZELLİK ANAHTARI: İleride bantlı montaj seçeneğini açmak istediğinizde
+    // aşağıdaki false değerini true yapmanız yeterlidir.
+    // =========================================================================
+    const ENABLE_TAPE_MOUNT = false;
     const WA_NUMBER = "905354553876";
 
+    const mountOptionRow = document.getElementById("mountOptionRow");
+    const mountSelect = document.getElementById("mountSelect");
+    const modelSelect = document.getElementById("modelSelect");
+
+    function syncTapeMountVisibility() {
+      if (ENABLE_TAPE_MOUNT && modelSelect.value === "kargo") {
+        mountOptionRow.classList.remove("hidden-feature");
+      } else {
+        mountOptionRow.classList.add("hidden-feature");
+      }
+    }
+
+    // 1. USTA KARAR SİHİRBAZI MANTIĞI
+    const wizState = { area: "pencere", shutter: "yok", pet: "yok" };
+    let wizRecommendation = { model: "pileli", meshIndex: 0 };
+
+    function updateWizard() {
+      const wizTitle = document.getElementById("wizTitle");
+      const wizDesc = document.getElementById("wizDesc");
+
+      if (wizState.pet === "var" && wizState.shutter === "yok" && wizState.area !== "surme") {
+        wizTitle.textContent = "Kilitli Menteşeli Sineklik + Çelik/Alüminyum Kedi Teli";
+        wizDesc.textContent = "Kediler pileli tüllerin alt kenarını patisiyle esnetebildiği için dış önü açık pencere ve balkon kapılarında en güvenli çözüm emniyet kilitli menteşeli kedi sinekliğidir.";
+        wizRecommendation = { model: "menteseli", meshIndex: 2 };
+      } else if (wizState.pet === "var" && (wizState.shutter === "var" || wizState.area === "surme")) {
+        wizTitle.textContent = wizState.area === "surme" ? "Sürgülü Sineklik + Yırtılmaz Pet Kedi Tülü" : "İnce Seri Pileli Sineklik + Yırtılmaz Pet Kedi Tülü";
+        wizDesc.textContent = "Dışarıda panjur/engel olduğu veya sürme ray kullanıldığı için dışa açılan menteşeli model sığmaz. Araya oturan profil ve pençeye dirençli Pet Tül öneriyoruz.";
+        wizRecommendation = { model: wizState.area === "surme" ? "surgulu" : "pileli", meshIndex: 1 };
+      } else if (wizState.shutter === "var") {
+        wizTitle.textContent = "İnce Seri Pileli (Plise) Sineklik";
+        wizDesc.textContent = "Panjur rayı veya korkuluk dışa açılımı engellediği için pencere ile panjur arasındaki dar boşluğa çalışan ince seri pileli model en uyumlu çözümdür.";
+        wizRecommendation = { model: "pileli", meshIndex: 0 };
+      } else if (wizState.area === "surme") {
+        wizTitle.textContent = "Raylı Sürgülü veya Çift Açılır Pileli Sineklik";
+        wizDesc.textContent = "Geniş sürme doğramalarda kanat hareketini engellemeyen raylı sürgülü veya ortadan birleşen duble pileli sistem en rahat kullanımı sunar.";
+        wizRecommendation = { model: "surgulu", meshIndex: 0 };
+      } else if (wizState.area === "balkon") {
+        wizTitle.textContent = "Pileli (Akordiyon) Kapı Sinekliği";
+        wizDesc.textContent = "Dar balkonlarda kapı kanadı dışarı çarpmasın ve çamaşırlık/masa kullanımını daraltmasın diye kendi içinde katlanan pileli kapı sinekliği tavsiye edilir.";
+        wizRecommendation = { model: "pileli", meshIndex: 0 };
+      } else {
+        wizTitle.textContent = "Pileli veya Menteşeli Sineklik (Standart Tül)";
+        wizDesc.textContent = "Dış cepheniz açık olduğu için hem ekonomik menteşeli modeli hem de açılırken yer kaplamayan pileli modeli rahatlıkla kullanabilirsiniz.";
+        wizRecommendation = { model: "pileli", meshIndex: 0 };
+      }
+    }
+
+    document.querySelectorAll(".wiz-options").forEach(group => {
+      group.querySelectorAll(".wiz-chip").forEach(chip => {
+        chip.addEventListener("click", () => {
+          group.querySelectorAll(".wiz-chip").forEach(c => c.classList.remove("active"));
+          chip.classList.add("active");
+          wizState[group.dataset.q] = chip.dataset.val;
+          updateWizard();
+        });
+      });
+    });
+
+    const widthCm = document.getElementById("widthCm");
+    const heightCm = document.getElementById("heightCm");
+    const tagInput = document.getElementById("tagInput");
+    const typeSelect = document.getElementById("typeSelect");
+    const meshSelect = document.getElementById("meshSelect");
+    const colorSelect = document.getElementById("colorSelect");
+    const cityInput = document.getElementById("cityInput");
+    const qtyInput = document.getElementById("qtyInput");
+
+    document.getElementById("applyWizardBtn").addEventListener("click", () => {
+      typeSelect.value = wizRecommendation.model;
+      meshSelect.selectedIndex = wizRecommendation.meshIndex;
+      if (wizState.area === "balkon") {
+        widthCm.value = 85; heightCm.value = 210; tagInput.value = "Balkon Kapısı";
+      } else if (wizState.area === "surme") {
+        widthCm.value = 150; heightCm.value = 220; tagInput.value = "Sürme Balkon";
+      } else {
+        widthCm.value = 100; heightCm.value = 120; tagInput.value = "Oda Penceresi";
+      }
+      document.getElementById("teklif").scrollIntoView({ behavior: "smooth" });
+    });
+
+    // 2. ÖRNEKLİ ÖLÇÜ REHBERİ SEKMELERİ
     const examples = {
       pencere: {
         title: "Standart PVC Pencere Ölçümü",
@@ -1049,40 +1302,26 @@
       document.getElementById("specModel").textContent = activeExample.model;
     };
 
-    const widthCm = document.getElementById("widthCm");
-    const heightCm = document.getElementById("heightCm");
-    const tagInput = document.getElementById("tagInput");
-    const modelSelect = document.getElementById("modelSelect");
-    const typeSelect = document.getElementById("typeSelect");
-    const colorSelect = document.getElementById("colorSelect");
-    const cityInput = document.getElementById("cityInput");
-    const qtyInput = document.getElementById("qtyInput");
-    const petCheck = document.getElementById("petCheck");
-
     document.getElementById("applyExampleBtn").addEventListener("click", () => {
       widthCm.value = activeExample.w;
       heightCm.value = activeExample.h;
       tagInput.value = activeExample.tag;
-      if (!petCheck.checked) {
-        typeSelect.value = activeExample.selectType;
-      }
+      typeSelect.value = activeExample.selectType;
       document.getElementById("teklif").scrollIntoView({ behavior: "smooth" });
     });
 
-    petCheck.addEventListener("change", () => {
-      if (petCheck.checked) typeSelect.value = "kedi";
-    });
-    typeSelect.addEventListener("change", () => {
-      petCheck.checked = typeSelect.value === "kedi";
-    });
-
+    // 3. HİZMET MODELİ & SEPET HESAPLAYICI
     document.querySelectorAll(".mode-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".mode-btn").forEach(b => b.classList.remove("active"));
         btn.classList.add("active");
         modelSelect.value = btn.dataset.mode;
+        syncTapeMountVisibility();
       });
     });
+
+    modelSelect.addEventListener("change", syncTapeMountVisibility);
+    syncTapeMountVisibility();
 
     const items = [];
     const basketItems = document.getElementById("basketItems");
@@ -1107,13 +1346,14 @@
       items.forEach((it, idx) => {
         total += it.price;
         qtySum += it.qty;
+        const mountNote = it.mountType ? ` | ${it.mountType}` : "";
         const row = document.createElement("div");
         row.className = "basket-item";
         row.innerHTML = `
           <div>
             <strong>${it.tag} • ${it.typeLabel}</strong><br>
-            <span style="color:var(--muted); font-size:0.8rem;">
-              ${it.w}×${it.h} cm | ${it.color} | ${it.qty} adet | ${it.modelLabel}
+            <span style="color:var(--muted); font-size:0.79rem;">
+              ${it.w}×${it.h} cm | ${it.mesh} | ${it.color} | ${it.qty} ad. (${it.modelLabel}${mountNote})
             </span>
           </div>
           <div style="display:flex; align-items:center; gap:8px;">
@@ -1130,7 +1370,8 @@
       const locText = cityInput.value.trim() ? `\nKonum / İlçe: ${cityInput.value.trim()}` : "";
       let msg = `Merhaba Gülen Sineklik, web sitenizden fiyat teklifi almak istiyorum:${locText}\n\n`;
       items.forEach((it, i) => {
-        msg += `${i + 1}) ${it.tag}: ${it.typeLabel} - ${it.w}x${it.h} cm (${it.color}, ${it.qty} adet) [${it.modelLabel}] ~ ${it.price.toLocaleString("tr-TR")} TL\n`;
+        const mountText = it.mountType ? `, ${it.mountType}` : "";
+        msg += `${i + 1}) ${it.tag}: ${it.typeLabel} (${it.mesh}) - ${it.w}x${it.h} cm, ${it.color}, ${it.qty} adet [${it.modelLabel}${mountText}] ~ ${it.price.toLocaleString("tr-TR")} TL\n`;
       });
       msg += `\nTahmini Ön Toplam: ${total.toLocaleString("tr-TR")} TL\nUygun olduğunuzda net fiyat ve ölçü teyidi için dönüş yapabilir misiniz?`;
 
@@ -1148,18 +1389,30 @@
       const w = Math.max(20, Number(widthCm.value) || 0);
       const h = Math.max(20, Number(heightCm.value) || 0);
       const qty = Math.max(1, Number(qtyInput.value) || 1);
-      const rate = Number(typeSelect.selectedOptions[0].dataset.rate || 1850);
+      const baseRate = Number(typeSelect.selectedOptions[0].dataset.rate || 1850);
+      const meshMult = Number(meshSelect.selectedOptions[0].dataset.mult || 1);
       const model = modelSelect.value;
+
       const areaEach = Math.max(0.5, (w / 100) * (h / 100));
       const discount = model === "kargo" ? 0.88 : 1;
-      const price = Math.round(areaEach * qty * rate * discount);
+
+      let mountExtra = 0;
+      let mountType = "";
+      if (ENABLE_TAPE_MOUNT && model === "kargo") {
+        mountExtra = Number(mountSelect.selectedOptions[0].dataset.extra || 0) * qty;
+        mountType = mountSelect.value;
+      }
+
+      const price = Math.round(areaEach * qty * baseRate * meshMult * discount + mountExtra);
 
       items.push({
         tag: tagInput.value.trim() || `Pencere ${items.length + 1}`,
         typeLabel: typeSelect.selectedOptions[0].textContent,
+        mesh: meshSelect.value,
         color: colorSelect.value,
         w, h, qty,
         modelLabel: model === "istanbul" ? "İstanbul Montaj" : "Kargo",
+        mountType,
         price
       });
 
