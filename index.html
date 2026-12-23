@@ -3,365 +3,108 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gülen Sineklik | İstanbul Keşif & Montaj ve Kargoyla Gönderim</title>
-  <meta name="description" content="Gülen Sineklik: İstanbul'da keşif ve montaj, ölçüyü kendiniz aldığınız modelde kargoyla özel üretim sineklik. Hızlı WhatsApp teklifi: 0535 455 38 76." />
+  <title>Gülen Sineklik | İstanbul Keşif &amp; Montaj ve Kargoyla Gönderim</title>
+  <meta name="description" content="Gülen Sineklik: İstanbul'da keşif ve montaj, kargoyla özel üretim sineklik, örnekli ölçü alma rehberi ve çoklu pencere WhatsApp teklifi." />
   <style>
     :root {
-      --bg: #f6f8f7;
+      --bg: #f5f8f6;
       --surface: #ffffff;
-      --surface-soft: #eef3f0;
-      --text: #15201b;
-      --muted: #4e6158;
+      --surface-soft: #edf4f0;
+      --text: #111c16;
+      --muted: #475a50;
       --primary: #14532d;
       --primary-hover: #0f3f22;
       --accent: #16a34a;
-      --border: #d7e2db;
-      --radius: 16px;
-      --shadow: 0 10px 30px rgba(20, 83, 45, 0.08);
+      --accent-hover: #15803d;
+      --border: #d3e2d8;
+      --radius-lg: 20px;
+      --radius: 14px;
+      --shadow: 0 12px 34px rgba(20, 83, 45, 0.07);
     }
-
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
     img { max-width: 100%; display: block; }
     a { color: inherit; text-decoration: none; }
+    .container { width: min(1160px, 92%); margin: 0 auto; }
 
-    .container {
-      width: min(1140px, 92%);
-      margin: 0 auto;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 14px 0;
-    }
-
-    .brand {
-      font-weight: 800;
-      font-size: 1.2rem;
-      color: var(--primary);
-      letter-spacing: -0.02em;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 20px;
-      flex-wrap: wrap;
-      font-size: 0.95rem;
-      color: var(--muted);
-    }
-
+    header { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 0; }
+    .brand { font-weight: 800; font-size: 1.3rem; color: var(--primary); }
+    .nav-links { display: flex; gap: 20px; flex-wrap: wrap; font-size: 0.94rem; font-weight: 600; color: var(--muted); }
     .nav-links a:hover { color: var(--primary); }
 
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 12px 18px;
-      border-radius: 12px;
-      font-weight: 600;
-      border: 1px solid transparent;
-      cursor: pointer;
-      transition: 0.2s ease;
-      font-size: 0.96rem;
-    }
-
-    .btn-primary {
-      background: var(--primary);
-      color: #fff;
-    }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 18px; border-radius: 12px; font-weight: 600; border: 1px solid transparent; cursor: pointer; font-size: 0.95rem; }
+    .btn-primary { background: var(--primary); color: #fff; }
     .btn-primary:hover { background: var(--primary-hover); }
+    .btn-whatsapp { background: var(--accent); color: #fff; }
+    .btn-whatsapp:hover { background: var(--accent-hover); }
+    .btn-outline { background: #fff; color: var(--primary); border-color: var(--border); }
 
-    .btn-whatsapp {
-      background: var(--accent);
-      color: #fff;
-    }
-    .btn-whatsapp:hover { filter: brightness(0.95); }
+    .badge { display: inline-block; background: var(--surface-soft); color: var(--primary); border: 1px solid var(--border); padding: 6px 12px; border-radius: 999px; font-size: 0.84rem; font-weight: 700; margin-bottom: 14px; }
+    section { padding: 48px 0; border-top: 1px solid rgba(20,83,45,0.06); }
+    .section-header { text-align: center; max-width: 700px; margin: 0 auto 30px; }
+    h1 { margin: 0 0 14px; font-size: clamp(2rem, 4.2vw, 3rem); line-height: 1.15; color: var(--primary); }
+    h2 { margin: 0 0 10px; font-size: clamp(1.55rem, 2.8vw, 2.15rem); color: var(--primary); }
+    .section-sub, .lead { color: var(--muted); margin: 0; }
 
-    .btn-outline {
-      background: #fff;
-      color: var(--primary);
-      border-color: var(--border);
-    }
+    .hero { padding: 44px 0 36px; border-top: 0; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 30px; align-items: center; }
+    .mode-switch { display: inline-flex; background: var(--surface-soft); padding: 4px; border-radius: 12px; border: 1px solid var(--border); gap: 4px; margin-top: 8px; }
+    .mode-btn { border: 0; background: transparent; padding: 10px 16px; border-radius: 9px; font-weight: 700; color: var(--muted); cursor: pointer; }
+    .mode-btn.active { background: #fff; color: var(--primary); box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+    .hero-media, .card, .example-box, .calc-form, .basket-box, .shipping-media, .faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); box-shadow: var(--shadow); overflow: hidden; }
+    .hero-media img { width: 100%; height: 390px; object-fit: cover; }
+    .hero-caption { padding: 12px 16px; display: flex; justify-content: space-between; font-size: 0.9rem; color: var(--muted); border-top: 1px solid var(--border); }
 
-    .hero {
-      padding: 44px 0 36px;
-    }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card { border-radius: var(--radius); }
+    .card img { width: 100%; height: 200px; object-fit: cover; border-bottom: 1px solid var(--border); }
+    .card-body { padding: 18px; }
+    .card h3 { margin: 6px 0 8px; color: var(--primary); font-size: 1.15rem; }
+    .card p { margin: 0 0 12px; color: var(--muted); font-size: 0.93rem; }
+    .card-meta { font-size: 0.85rem; background: var(--surface-soft); padding: 8px 12px; border-radius: 8px; display: flex; justify-content: space-between; }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 28px;
-      align-items: center;
-    }
+    .guide-tabs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 20px; }
+    .tab-btn { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 14px; text-align: left; cursor: pointer; }
+    .tab-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .tab-btn strong { display: block; font-size: 0.98rem; }
+    .tab-btn span { font-size: 0.82rem; opacity: 0.85; }
 
-    .badge {
-      display: inline-block;
-      background: var(--surface-soft);
-      color: var(--primary);
-      border: 1px solid var(--border);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      margin-bottom: 14px;
-    }
+    .example-box { padding: 22px; display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: center; margin-bottom: 22px; }
+    .example-box img { width: 100%; max-height: 330px; object-fit: contain; background: #0f1c2d; border-radius: var(--radius); }
+    .spec-list { display: grid; gap: 8px; margin: 14px 0; }
+    .spec-item { display: flex; justify-content: space-between; padding: 8px 12px; background: var(--surface-soft); border-radius: 8px; font-size: 0.92rem; }
+    .mistake-box { background: #fef2f2; border: 1px solid #fecaca; border-radius: var(--radius); padding: 16px; margin-top: 14px; }
+    .mistake-box h4 { margin: 0 0 8px; color: #991b1b; }
+    .mistake-box ul { margin: 0; padding-left: 18px; color: #7f1d1d; font-size: 0.9rem; }
 
-    h1 {
-      margin: 0 0 14px;
-      font-size: clamp(2rem, 4vw, 3rem);
-      line-height: 1.15;
-      letter-spacing: -0.03em;
-    }
+    .calc-container { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 24px; align-items: start; }
+    .calc-form, .basket-box { padding: 22px; }
+    .form-row { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-bottom: 14px; }
+    label { display: flex; flex-direction: column; gap: 6px; font-size: 0.88rem; font-weight: 700; color: var(--primary); }
+    input, select { padding: 11px 12px; border-radius: 10px; border: 1px solid var(--border); font-size: 0.96rem; color: var(--text); background: #fff; }
+    .toggle-label { flex-direction: row; align-items: center; gap: 10px; background: #f0faf4; border: 1px solid #bbf7d0; padding: 11px; border-radius: 10px; cursor: pointer; margin-top: auto; }
+    .toggle-label input { width: auto; }
 
-    .lead {
-      color: var(--muted);
-      font-size: 1.06rem;
-      margin: 0 0 22px;
-    }
+    .basket-items { max-height: 250px; overflow-y: auto; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 12px 0; margin: 12px 0; }
+    .basket-item { display: flex; justify-content: space-between; align-items: center; background: var(--surface-soft); padding: 10px 12px; border-radius: 10px; margin-bottom: 8px; font-size: 0.88rem; }
+    .basket-total { display: flex; justify-content: space-between; font-size: 1.08rem; font-weight: 800; margin-bottom: 12px; }
+    .btn-remove { background: transparent; border: 0; color: #dc2626; font-weight: 800; font-size: 1.15rem; cursor: pointer; }
 
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 18px;
-    }
+    .shipping-section { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; }
+    .shipping-media img { width: 100%; height: 360px; object-fit: cover; }
 
-    .mode-switch {
-      display: inline-flex;
-      background: var(--surface-soft);
-      padding: 4px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      gap: 4px;
-    }
-
-    .mode-btn {
-      border: 0;
-      background: transparent;
-      padding: 9px 14px;
-      border-radius: 9px;
-      font-weight: 600;
-      color: var(--muted);
-      cursor: pointer;
-    }
-
-    .mode-btn.active {
-      background: var(--surface);
-      color: var(--primary);
-      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-    }
-
-    .hero-media {
-      background: var(--surface);
-      border-radius: var(--radius);
-      overflow: hidden;
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow);
-    }
-
-    .hero-media img {
-      width: 100%;
-      height: 390px;
-      object-fit: cover;
-    }
-
-    .hero-caption {
-      padding: 12px 16px;
-      font-size: 0.9rem;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-    }
-
-    section { padding: 42px 0; }
-    h2 {
-      margin: 0 0 10px;
-      font-size: clamp(1.5rem, 2.6vw, 2.1rem);
-      letter-spacing: -0.02em;
-    }
-    .section-sub {
-      color: var(--muted);
-      margin: 0 0 24px;
-    }
-
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-      box-shadow: var(--shadow);
-    }
-
-    .card h3 { margin: 0 0 8px; font-size: 1.12rem; }
-    .card p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-
-    .calc-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 22px;
-      align-items: start;
-    }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 14px;
-    }
-
-    label {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      font-size: 0.9rem;
-      font-weight: 600;
-    }
-
-    input, select {
-      padding: 11px 12px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      background: #fff;
-      font-size: 0.96rem;
-      color: var(--text);
-    }
-
-    .summary-box {
-      background: var(--surface-soft);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
-    }
-
-    .summary-row {
-      display: flex;
-      justify-content: space-between;
-      padding: 8px 0;
-      border-bottom: 1px dashed var(--border);
-      font-size: 0.95rem;
-    }
-
-    .summary-row:last-of-type { border-bottom: 0; }
-
-    .guide-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 22px;
-      align-items: center;
-    }
-
-    .guide-media {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-    }
-
-    .guide-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .steps {
-      display: grid;
-      gap: 12px;
-    }
-
-    .step {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
-    }
-
-    .step strong { color: var(--primary); }
-
-    .shipping-media {
-      border-radius: var(--radius);
-      overflow: hidden;
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow);
-    }
-
-    .shipping-media img {
-      width: 100%;
-      height: 320px;
-      object-fit: cover;
-    }
-
-    .faq-list {
-      display: grid;
-      gap: 10px;
-    }
-
-    .faq-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-    }
-
-    .faq-btn {
-      width: 100%;
-      text-align: left;
-      background: transparent;
-      border: 0;
-      padding: 16px 18px;
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--text);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      cursor: pointer;
-    }
-
-    .faq-panel {
-      display: none;
-      padding: 0 18px 16px;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
+    .faq-list { display: grid; gap: 12px; max-width: 820px; margin: 0 auto; }
+    .faq-btn { width: 100%; text-align: left; background: #fff; border: 0; padding: 18px 20px; font-size: 1rem; font-weight: 700; color: var(--primary); display: flex; justify-content: space-between; cursor: pointer; }
+    .faq-panel { display: none; padding: 0 20px 18px; color: var(--muted); border-top: 1px dashed var(--border); background: #fafcfb; }
     .faq-item.open .faq-panel { display: block; }
 
-    footer {
-      margin-top: 32px;
-      padding: 28px 0 40px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
+    footer { background: #0f2d1a; color: #e2ece6; padding: 36px 0; margin-top: 40px; }
+    .footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
 
     @media (max-width: 900px) {
-      .hero-grid, .grid-3, .calc-grid, .guide-grid { grid-template-columns: 1fr; }
+      .hero-grid, .grid-3, .guide-tabs, .example-box, .calc-container, .shipping-section, .form-row { grid-template-columns: 1fr; }
       .nav-links { display: none; }
     }
   </style>
@@ -370,10 +113,10 @@
   <header>
     <div class="container nav">
       <a class="brand" href="#">Gülen Sineklik</a>
-      <nav class="nav-links" aria-label="Ana menü">
+      <nav class="nav-links">
         <a href="#cesitler">Çeşitler</a>
-        <a href="#teklif">Teklif Hesapla</a>
-        <a href="#olcu-rehberi">Ölçü Rehberi</a>
+        <a href="#olcu-rehberi">Örnekli Ölçü</a>
+        <a href="#teklif">Sepet &amp; Teklif</a>
         <a href="#kargo">Kargo</a>
         <a href="#sss">SSS</a>
       </nav>
@@ -385,207 +128,246 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <span class="badge">İstanbul Keşif &amp; Montaj • Kargoyla Özel Üretim</span>
+          <span class="badge">İstanbul Keşif &amp; Montaj • Kargoyla Gönderim</span>
           <h1>Pencerenize Tam Uyumlu Sineklik Çözümleri</h1>
-          <p class="lead">
-            Gülen Sineklik ile İstanbul’da yerinde keşif ve montaj yaptırabilir; ölçüyü kendiniz alarak Türkiye geneline korumalı kargoyla gönderim seçeneğinden yararlanabilirsiniz.
-          </p>
+          <p class="lead">İstanbul’da yerinde keşif ve montaj; ölçüyü kendiniz aldığınız modelde korumalı kargoyla gönderim. Ölçü bilmeyenler için örnekli rehber ve çoklu pencere WhatsApp listesi.</p>
 
-          <div class="mode-switch" role="group" aria-label="Hizmet modeli seçimi">
+          <div class="mode-switch" role="group" aria-label="Hizmet modeli">
             <button type="button" class="mode-btn active" data-mode="istanbul">İstanbul (Keşif + Montaj)</button>
-            <button type="button" class="mode-btn" data-mode="kargo">Kargoyla Gönderim</button>
+            <button type="button" class="mode-btn" data-mode="kargo">Kargoyla Gönderim (-%15)</button>
           </div>
 
-          <div class="hero-actions" style="margin-top: 16px;">
-            <a class="btn btn-primary" href="#teklif">Hızlı Teklif Hesapla</a>
-            <a class="btn btn-outline" href="tel:+905354553876">Ara: 0535 455 38 76</a>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:18px;">
+            <a class="btn btn-primary" href="#teklif">Sepet Oluştur</a>
+            <a class="btn btn-outline" href="#olcu-rehberi">Örnekle Ölçü Al</a>
           </div>
         </div>
 
         <div class="hero-media">
-          <img src="./pileli.jpeg" alt="İstanbul manzaralı pencerede pileli sineklik uygulaması" />
-          <div class="hero-caption">İstanbul’da keşif + montaj; diğer bölgelere ölçüye özel kargo gönderimi.</div>
+          <img src="./pileli.jpeg" alt="İstanbul manzaralı pencerede pileli sineklik uygulaması" onerror="this.src='./olcu.jpeg'" />
+          <div class="hero-caption">
+            <span>İstanbul Montaj &amp; Kargo</span>
+            <a href="tel:+905354553876" style="font-weight:700; color:var(--accent);">0535 455 38 76</a>
+          </div>
         </div>
       </div>
     </section>
 
     <section id="cesitler">
       <div class="container">
-        <h2>Sineklik Çeşitleri</h2>
-        <p class="section-sub">Tüm pencere ve kapı profillerine uygun üretim ve montaj seçenekleri.</p>
+        <div class="section-header">
+          <h2>Görsel Referanslı Sineklik Çeşitleri</h2>
+          <p class="section-sub">Her pencere ve kapı tipine uygun çözümleri görselleriyle inceleyin.</p>
+        </div>
+
         <div class="grid-3">
           <article class="card">
-            <h3>Pileli (Plise) Sineklik</h3>
-            <p>Balkon kapıları ve geniş pencerelerde akordiyon yapısıyla yer kaplamadan açılır.</p>
+            <img src="./pileli.jpeg" alt="Pileli sineklik uygulaması" />
+            <div class="card-body">
+              <span class="badge" style="margin-bottom:6px;">En Popüler</span>
+              <h3>Pileli (Plise) Sineklik</h3>
+              <p>Akordiyon yapısıyla katlanır, balkon ve teras kapılarında yer kaplamaz.</p>
+              <div class="card-meta"><span>İdeal Alan</span><strong>Balkon &amp; Geniş Cam</strong></div>
+            </div>
           </article>
+
           <article class="card">
-            <h3>Menteşeli Sineklik</h3>
-            <p>Klasik pencere kasalarına sağlam alüminyum çerçeve ile kolayca uygulanır.</p>
+            <img src="./menteseli.jpeg" alt="Menteşeli alüminyum sineklik" onerror="this.src='./pileli.jpeg'" />
+            <div class="card-body">
+              <span class="badge" style="margin-bottom:6px;">Klasik &amp; Pratik</span>
+              <h3>Menteşeli Sineklik</h3>
+              <p>Çıkarılıp yıkanabilen sağlam çerçeve; standart pencere kasalarına birebir uyum.</p>
+              <div class="card-meta"><span>İdeal Alan</span><strong>Standart Pencere</strong></div>
+            </div>
           </article>
+
           <article class="card">
-            <h3>Sürgülü Sineklik</h3>
-            <p>Raylı sistemlerde pencere açılımını engellemeden yatay olarak kayar.</p>
+            <img src="./surgulu.jpeg" alt="Sürgülü sineklik uygulaması" onerror="this.src='./pileli.jpeg'" />
+            <div class="card-body">
+              <span class="badge" style="margin-bottom:6px;">Raylı Sistem</span>
+              <h3>Sürgülü Sineklik</h3>
+              <p>Ray üzerinde yana kayar; sürme kapılar ve Fransız balkonlarda rahat açılır.</p>
+              <div class="card-meta"><span>İdeal Alan</span><strong>Sürme Kapı</strong></div>
+            </div>
           </article>
+
           <article class="card">
-            <h3>Kedi Teli Sineklik</h3>
-            <p>Patili dostlar için yırtılmaya dirençli güçlendirilmiş file seçeneği.</p>
+            <img src="./kedi-teli.jpeg" alt="Kedi teli sineklik" onerror="this.src='./pileli.jpeg'" />
+            <div class="card-body">
+              <span class="badge" style="margin-bottom:6px;">Patili Dostlar</span>
+              <h3>Kedi Teli Sineklik</h3>
+              <p>Yırtılmaya karşı güçlendirilmiş örgü ve emniyetli kilit seçeneği.</p>
+              <div class="card-meta"><span>İdeal Alan</span><strong>Kedi / Köpekli Ev</strong></div>
+            </div>
           </article>
+
           <article class="card">
-            <h3>Stor Sineklik</h3>
-            <p>Yukarı doğru rulo halinde toplanan, mevsimsel kullanım için pratik model.</p>
+            <img src="./olcu.jpeg" alt="Stor ve özel ölçü sineklik" />
+            <div class="card-body">
+              <span class="badge" style="margin-bottom:6px;">Rulo / Özel Kesim</span>
+              <h3>Stor &amp; Kasa İçi Sineklik</h3>
+              <p>İsteğe göre yukarı toplanan rulo sistem veya panjurlu kasalara özel kesim.</p>
+              <div class="card-meta"><span>İdeal Alan</span><strong>Mutfak &amp; Panjur</strong></div>
+            </div>
           </article>
+
           <article class="card">
-            <h3>Kasa İçi / Dışı Özel Kesim</h3>
-            <p>PVC, alüminyum ve ahşap doğramalara milimetrik uyum için özel üretim.</p>
+            <img src="./kargo.jpeg" alt="Korumalı kargo paketleme" />
+            <div class="card-body">
+              <span class="badge" style="margin-bottom:6px;">Ölçüye Özel</span>
+              <h3>Kargoya Hazır Paket</h3>
+              <p>Köşe koruyuculu kutuda, montaj aparatlarıyla Türkiye geneline gönderim.</p>
+              <div class="card-meta"><span>İdeal Alan</span><strong>Kendi Montajınız</strong></div>
+            </div>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="teklif">
-      <div class="container">
-        <h2>Tahmini Teklif Hesaplayıcı</h2>
-        <p class="section-sub">Ölçüleri girin, tahmini tutarı görün ve tek tıkla WhatsApp üzerinden teyit alın.</p>
-
-        <div class="calc-grid">
-          <form class="card form-grid" id="calcForm">
-            <label>
-              Hizmet Modeli
-              <select id="modelSelect">
-                <option value="istanbul">İstanbul (Keşif + Montaj)</option>
-                <option value="kargo">Kargoyla Gönderim (Ölçüye Özel)</option>
-              </select>
-            </label>
-
-            <label>
-              Sineklik Çeşidi
-              <select id="typeSelect">
-                <option value="pileli" data-rate="1850">Pileli Sineklik</option>
-                <option value="menteseli" data-rate="1350">Menteşeli Sineklik</option>
-                <option value="surgulu" data-rate="1750">Sürgülü Sineklik</option>
-                <option value="kedi" data-rate="2100">Kedi Teli Sineklik</option>
-                <option value="stor" data-rate="1900">Stor Sineklik</option>
-              </select>
-            </label>
-
-            <label>
-              En (cm)
-              <input type="number" id="widthCm" min="20" max="400" value="100" required />
-            </label>
-
-            <label>
-              Boy (cm)
-              <input type="number" id="heightCm" min="20" max="400" value="120" required />
-            </label>
-
-            <label>
-              Adet
-              <input type="number" id="qtyInput" min="1" max="50" value="1" required />
-            </label>
-
-            <label>
-              İlçe / Kargo İli
-              <input type="text" id="locationInput" placeholder="Örn: Kadıköy veya İzmir" />
-            </label>
-          </form>
-
-          <div class="summary-box">
-            <div class="summary-row"><span>Toplam Alan</span><strong id="areaOut">1.20 m²</strong></div>
-            <div class="summary-row"><span>Model</span><strong id="modelOut">İstanbul (Keşif + Montaj)</strong></div>
-            <div class="summary-row"><span>Tahmini Tutar</span><strong id="priceOut">2.220 TL</strong></div>
-            <p style="font-size: 0.85rem; color: var(--muted); margin: 10px 0 14px;">
-              * Ön bilgilendirme amaçlıdır; net fiyat kasa yapısı, renk ve kargo/montaj detayına göre WhatsApp’ta kesinleşir.
-            </p>
-            <a id="waOrderBtn" class="btn btn-whatsapp" style="width: 100%;" href="https://wa.me/905354553876" target="_blank" rel="noopener">
-              WhatsApp ile Teklif Gönder
-            </a>
-          </div>
         </div>
       </div>
     </section>
 
     <section id="olcu-rehberi">
       <div class="container">
-        <h2>Ölçü Alma Rehberi (Kargo Siparişleri İçin)</h2>
-        <p class="section-sub">Kargoyla gönderimlerde hatasız üretim için şemadaki gibi iç ve dış ölçüleri kontrol edin.</p>
+        <div class="section-header">
+          <h2>Hiç Ölçü Bilmeyenler İçin Örnekli Rehber</h2>
+          <p class="section-sub">Kendi pencerenize en benzeyen örneği seçin; iç ve dış ölçü farkını şemadan kontrol edin.</p>
+        </div>
 
-        <div class="guide-grid">
-          <div class="guide-media">
-            <img src="./olcu.jpeg" alt="PVC pencere kasasında en ve boy ölçü alma şeması" />
+        <div class="guide-tabs">
+          <button type="button" class="tab-btn active" onclick="switchExample('pencere', this)"><strong>1. Standart Pencere</strong><span>Örnek: 100 × 120 cm</span></button>
+          <button type="button" class="tab-btn" onclick="switchExample('kapi', this)"><strong>2. Balkon Kapısı</strong><span>Örnek: 85 × 210 cm</span></button>
+          <button type="button" class="tab-btn" onclick="switchExample('banyo', this)"><strong>3. Banyo / WC</strong><span>Örnek: 55 × 65 cm</span></button>
+          <button type="button" class="tab-btn" onclick="switchExample('surme', this)"><strong>4. Geniş Sürme</strong><span>Örnek: 150 × 220 cm</span></button>
+        </div>
+
+        <div class="example-box">
+          <img id="exampleImg" src="./olcu.jpeg" alt="Ölçü alma şeması" />
+          <div>
+            <h3 id="exampleTitle" style="margin:0 0 8px; color:var(--primary);">Standart PVC Pencere Ölçümü</h3>
+            <p id="exampleDesc" style="margin:0; color:var(--muted);">Açılan kanadı açtığınızda contadan contaya (iç boşluk) 3 noktadan ölçün, en dar değeri baz alın.</p>
+            <div class="spec-list">
+              <div class="spec-item"><span>Ölçüm Tipi</span><strong id="specType">İç Boşluk</strong></div>
+              <div class="spec-item"><span>Tipik En</span><strong id="specEn">60 – 110 cm</strong></div>
+              <div class="spec-item"><span>Tipik Boy</span><strong id="specBoy">100 – 140 cm</strong></div>
+              <div class="spec-item"><span>Önerilen Model</span><strong id="specModel">Pileli veya Menteşeli</strong></div>
+            </div>
+            <button type="button" class="btn btn-outline" id="applyExampleBtn">Bu Örneği Hesaplayıcıya Aktar</button>
+          </div>
+        </div>
+
+        <div class="example-box" style="margin-bottom:0;">
+          <img src="./ic-dis-olcu.jpeg" alt="İç ölçü ve dış ölçü karşılaştırma şeması" onerror="this.src='./olcu.jpeg'" />
+          <div>
+            <h3 style="margin:0 0 10px; color:var(--primary);">İç Ölçü vs. Dış Ölçü</h3>
+            <p style="margin:0 0 10px; color:var(--muted);"><strong>İç ölçü:</strong> Kanat açıldığında conta/iç çerçeve boşluğu. <strong>Dış ölçü:</strong> Dış montajda kasanın toplam genişlik ve yüksekliği.</p>
+            <div class="mistake-box">
+              <h4>En Sık Yapılan 3 Hata</h4>
+              <ul>
+                <li>Denizlik/mermer taşmasını ölçüye katmak.</li>
+                <li>Kol, panjur rayı veya ferforje payını unutmak.</li>
+                <li>Tek noktadan ölçüp yamuk kasayı kaçırmak.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="teklif">
+      <div class="container">
+        <div class="section-header">
+          <h2>Çoklu Pencere Sepeti &amp; WhatsApp Teklifi</h2>
+          <p class="section-sub">Evdeki tüm pencereleri tek tek ekleyin; babanıza tek mesajda toplu liste gönderin.</p>
+        </div>
+
+        <div class="calc-container">
+          <div class="calc-form">
+            <div class="form-row">
+              <label>Hizmet Modeli
+                <select id="modelSelect">
+                  <option value="istanbul">İstanbul (Keşif + Montaj)</option>
+                  <option value="kargo">Kargoyla Gönderim (-%15)</option>
+                </select>
+              </label>
+              <label>Oda / Konum
+                <input type="text" id="tagInput" value="Salon" placeholder="Örn: Balkon, Mutfak" />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>Sineklik Çeşidi
+                <select id="typeSelect">
+                  <option value="pileli" data-rate="1850">Pileli Sineklik</option>
+                  <option value="menteseli" data-rate="1350">Menteşeli Sineklik</option>
+                  <option value="surgulu" data-rate="1750">Sürgülü Sineklik</option>
+                  <option value="kedi" data-rate="2100">Kedi Teli Sineklik</option>
+                  <option value="stor" data-rate="1900">Stor Sineklik</option>
+                </select>
+              </label>
+              <label class="toggle-label">
+                <input type="checkbox" id="petCheck" />
+                <span>Evde kedi var (Kedi Teli seç)</span>
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>En (cm)<input type="number" id="widthCm" min="20" max="350" value="100" /></label>
+              <label>Boy (cm)<input type="number" id="heightCm" min="20" max="350" value="120" /></label>
+            </div>
+
+            <div class="form-row">
+              <label>Adet<input type="number" id="qtyInput" min="1" max="50" value="1" /></label>
+              <div style="display:flex; align-items:flex-end;">
+                <button type="button" class="btn btn-primary" id="addBtn" style="width:100%;">Sepete Ekle</button>
+              </div>
+            </div>
           </div>
 
-          <div class="steps">
-            <div class="step">
-              <strong>1. En Ölçüsü:</strong> Pencere kasasının iç kenarından diğer iç kenarına (veya dış montajda kasa dışına) 3 farklı noktadan ölçün, en dar değeri baz alın.
+          <div class="basket-box">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <h3 style="margin:0; color:var(--primary);">Sipariş Sepeti</h3>
+              <span class="badge" id="basketCount" style="margin:0;">0 Ürün</span>
             </div>
-            <div class="step">
-              <strong>2. Boy Ölçüsü:</strong> Üst kasadan alt eşiğe kadar dikey ölçün; denizlik çıkıntısı ve pervaz payını mutlaka not edin.
+            <div class="basket-items" id="basketItems">
+              <div style="text-align:center; color:var(--muted); padding:16px 0;">Henüz pencere eklenmedi.</div>
             </div>
-            <div class="step">
-              <strong>3. Engel &amp; Derinlik Kontrolü:</strong> Pencere kolu, panjur rayı veya çiçeklik gibi açılmayı etkileyen detayların fotoğrafını çekin.
-            </div>
-            <div class="step">
-              <strong>4. WhatsApp Teyidi:</strong> Ölçüleri ve pencere fotoğrafını <strong>0535 455 38 76</strong> hattına göndererek üretim öncesi onay alın.
-            </div>
+            <div class="basket-total"><span>Tahmini Toplam</span><span id="totalPrice">0 TL</span></div>
+            <a id="sendWaBtn" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener" style="width:100%; pointer-events:none; opacity:0.6;">
+              WhatsApp ile Toplu Teklif Gönder
+            </a>
           </div>
         </div>
       </div>
     </section>
 
     <section id="kargo">
-      <div class="container">
-        <h2>Korumalı Kargo &amp; Paketleme</h2>
-        <p class="section-sub">Ölçüye özel hazırlanan profiller köşe korumalı kutularla hasarsız kargolanır.</p>
+      <div class="container shipping-section">
+        <div>
+          <span class="badge">Korumalı Gönderim</span>
+          <h2>Kargoda Hasarsız Paketleme</h2>
+          <p class="lead">Köşe korumalı kutular ve montaj aparatlarıyla gönderim yapılır. Üretim öncesi ölçü ve pencere fotoğrafını WhatsApp’tan birlikte teyit ederiz.</p>
+        </div>
         <div class="shipping-media">
-          <img src="./kargo.jpeg" alt="Kargoya hazır korumalı paketlenmiş alüminyum sineklikler" />
+          <img src="./kargo.jpeg" alt="Kargoya hazır korumalı sineklik paketleri" />
         </div>
       </div>
     </section>
 
     <section id="sss">
       <div class="container">
-        <h2>Sıkça Sorulan Sorular</h2>
-        <p class="section-sub">Montaj, ölçü, kargo ve iade/değişim süreçleri hakkında merak edilenler.</p>
-
+        <div class="section-header">
+          <h2>Sıkça Sorulan Sorular</h2>
+        </div>
         <div class="faq-list">
           <div class="faq-item open">
-            <button class="faq-btn" type="button" aria-expanded="true">
-              <span>Şu anda hangi bölgelere hizmet veriyorsunuz?</span>
-              <span>+</span>
-            </button>
-            <div class="faq-panel">
-              Yerinde keşif ve montaj hizmetimiz şimdilik yalnızca <strong>İstanbul</strong> ilçelerindedir. Diğer şehirlere ölçüyü sizin aldığınız kargoyla gönderim modeliyle üretim yapıyoruz.
-            </div>
+            <button type="button" class="faq-btn" aria-expanded="true"><span>Hangi bölgelere hizmet veriyorsunuz?</span><span>−</span></button>
+            <div class="faq-panel">Keşif ve montaj şimdilik yalnızca <strong>İstanbul</strong> ilçelerindedir; diğer bölgelere ölçüyü sizin aldığınız kargoyla gönderim yapılır.</div>
           </div>
-
           <div class="faq-item">
-            <button class="faq-btn" type="button" aria-expanded="false">
-              <span>İç ölçü mü dış ölçü mü vermeliyim?</span>
-              <span>+</span>
-            </button>
-            <div class="faq-panel">
-              Model ve doğrama tipine göre değişir. Emin olamadığınız durumlarda pencere kasasının net fotoğrafını ve en/boy değerlerini WhatsApp’tan göndererek teyit alabilirsiniz.
-            </div>
+            <button type="button" class="faq-btn" aria-expanded="false"><span>Ölçüyü yanlış alırsam ne olur?</span><span>+</span></button>
+            <div class="faq-panel">Üretim öncesi <strong>0535 455 38 76</strong> WhatsApp hattından pencere fotoğrafı ve ölçüleri birlikte teyit ediyoruz.</div>
           </div>
-
           <div class="faq-item">
-            <button class="faq-btn" type="button" aria-expanded="false">
-              <span>Kargoyla gelen ürünlerde iade veya değişim var mı?</span>
-              <span>+</span>
-            </button>
-            <div class="faq-panel">
-              Ölçüye özel üretilen sinekliklerde hatalı üretim veya kargo hasarı durumunda değişim/onarım desteği sağlanır; müşteri kaynaklı yanlış ölçü alımlarında üretim öncesi teyit adımıyla riski en aza indiriyoruz.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button class="faq-btn" type="button" aria-expanded="false">
-              <span>Kedi teli gerçekten dayanıklı mı?</span>
-              <span>+</span>
-            </button>
-            <div class="faq-panel">
-              Standart tüllere kıyasla çok daha kalın ve mukavemetli örgüye sahiptir; tırmalama ve yaslanmaya karşı yüksek direnç sunar.
-            </div>
+            <button type="button" class="faq-btn" aria-expanded="false"><span>İade ve değişim şartları nelerdir?</span><span>+</span></button>
+            <div class="faq-panel">Ölçüye özel üretimlerde hatalı üretim veya kargo hasarında değişim/onarım desteği sağlanır.</div>
           </div>
         </div>
       </div>
@@ -593,71 +375,127 @@
   </main>
 
   <footer>
-    <div class="container" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;">
-      <div><strong>Gülen Sineklik</strong> • İstanbul Keşif &amp; Montaj • Kargoyla Gönderim</div>
+    <div class="container footer-row">
+      <div><strong>Gülen Sineklik</strong> • İstanbul Montaj &amp; Kargoyla Gönderim</div>
       <div>İletişim / WhatsApp: <a href="tel:+905354553876"><strong>0535 455 38 76</strong></a></div>
     </div>
   </footer>
 
   <script>
     const WA_NUMBER = "905354553876";
-    const modelSelect = document.getElementById("modelSelect");
-    const typeSelect = document.getElementById("typeSelect");
+    const examples = {
+      pencere: { title: "Standart PVC Pencere Ölçümü", desc: "Açılan kanadı açtığınızda contadan contaya (iç boşluk) 3 noktadan ölçün, en dar değeri baz alın.", type: "İç Boşluk", en: "60 – 110 cm", boy: "100 – 140 cm", model: "Pileli veya Menteşeli", w: 100, h: 120, tag: "Salon" },
+      kapi:    { title: "Balkon Kapısı Ölçümü", desc: "Kapıyı açıp iç kasa sınırlarını ölçün; denizlik veya eşik çıkıntısını not edin.", type: "İç Boşluk", en: "70 – 95 cm", boy: "190 – 225 cm", model: "Pileli Kapı", w: 85, h: 210, tag: "Balkon Kapısı" },
+      banyo:   { title: "Banyo / WC Camı Ölçümü", desc: "Küçük vasistas pencerelerde iç boşluk veya kasa dışı ölçüyü kontrol edin.", type: "İç / Dış", en: "40 – 65 cm", boy: "50 – 80 cm", model: "Menteşeli veya Stor", w: 55, h: 65, tag: "Banyo" },
+      surme:   { title: "Geniş Sürme Cam Ölçümü", desc: "Ray genişliği ve kasa payını ölçüp fotorafla WhatsApp’tan teyit alın.", type: "Ray / Dış", en: "120 – 240 cm", boy: "200 – 240 cm", model: "Sürgülü / Pileli", w: 150, h: 220, tag: "Sürme Cam" }
+    };
+    let activeExample = examples.pencere;
+
+    window.switchExample = function(key, btn) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeExample = examples[key];
+      document.getElementById("exampleTitle").textContent = activeExample.title;
+      document.getElementById("exampleDesc").textContent = activeExample.desc;
+      document.getElementById("specType").textContent = activeExample.type;
+      document.getElementById("specEn").textContent = activeExample.en;
+      document.getElementById("specBoy").textContent = activeExample.boy;
+      document.getElementById("specModel").textContent = activeExample.model;
+    };
+
     const widthCm = document.getElementById("widthCm");
     const heightCm = document.getElementById("heightCm");
+    const tagInput = document.getElementById("tagInput");
+    const modelSelect = document.getElementById("modelSelect");
+    const typeSelect = document.getElementById("typeSelect");
     const qtyInput = document.getElementById("qtyInput");
-    const locationInput = document.getElementById("locationInput");
+    const petCheck = document.getElementById("petCheck");
 
-    const areaOut = document.getElementById("areaOut");
-    const modelOut = document.getElementById("modelOut");
-    const priceOut = document.getElementById("priceOut");
-    const waOrderBtn = document.getElementById("waOrderBtn");
+    document.getElementById("applyExampleBtn").addEventListener("click", () => {
+      widthCm.value = activeExample.w;
+      heightCm.value = activeExample.h;
+      tagInput.value = activeExample.tag;
+      document.getElementById("teklif").scrollIntoView({ behavior: "smooth" });
+    });
 
-    function updateCalc() {
+    petCheck.addEventListener("change", () => { if (petCheck.checked) typeSelect.value = "kedi"; });
+    typeSelect.addEventListener("change", () => { petCheck.checked = typeSelect.value === "kedi"; });
+
+    document.querySelectorAll(".mode-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".mode-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        modelSelect.value = btn.dataset.mode;
+      });
+    });
+
+    const items = [];
+    const basketItems = document.getElementById("basketItems");
+    const basketCount = document.getElementById("basketCount");
+    const totalPrice = document.getElementById("totalPrice");
+    const sendWaBtn = document.getElementById("sendWaBtn");
+
+    function renderBasket() {
+      if (!items.length) {
+        basketItems.innerHTML = `<div style="text-align:center; color:var(--muted); padding:16px 0;">Henüz pencere eklenmedi.</div>`;
+        basketCount.textContent = "0 Ürün";
+        totalPrice.textContent = "0 TL";
+        sendWaBtn.style.pointerEvents = "none";
+        sendWaBtn.style.opacity = "0.6";
+        return;
+      }
+      let total = 0, qtySum = 0;
+      basketItems.innerHTML = "";
+      items.forEach((it, idx) => {
+        total += it.price;
+        qtySum += it.qty;
+        const row = document.createElement("div");
+        row.className = "basket-item";
+        row.innerHTML = `<div><strong>${it.tag} • ${it.typeLabel}</strong><br><span style="color:var(--muted); font-size:0.8rem;">${it.w}×${it.h} cm | ${it.qty} adet | ${it.modelLabel}</span></div><div style="display:flex; align-items:center; gap:8px;"><strong>${it.price.toLocaleString("tr-TR")} TL</strong><button type="button" class="btn-remove" onclick="removeItem(${idx})">×</button></div>`;
+        basketItems.appendChild(row);
+      });
+      basketCount.textContent = `${qtySum} Ürün`;
+      totalPrice.textContent = `${total.toLocaleString("tr-TR")} TL`;
+
+      let msg = "Merhaba Gülen Sineklik, sitenizden toplu teklif istiyorum:\n\n";
+      items.forEach((it, i) => {
+        msg += `${i + 1}) ${it.tag}: ${it.typeLabel} (${it.w}x${it.h} cm, ${it.qty} adet) - ${it.modelLabel} [${it.price.toLocaleString("tr-TR")} TL]\n`;
+      });
+      msg += `\nTahmini Toplam: ${total.toLocaleString("tr-TR")} TL`;
+      sendWaBtn.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+      sendWaBtn.style.pointerEvents = "auto";
+      sendWaBtn.style.opacity = "1";
+    }
+
+    window.removeItem = i => { items.splice(i, 1); renderBasket(); };
+
+    document.getElementById("addBtn").addEventListener("click", () => {
       const w = Math.max(20, Number(widthCm.value) || 0);
       const h = Math.max(20, Number(heightCm.value) || 0);
       const qty = Math.max(1, Number(qtyInput.value) || 1);
-      const area = (w / 100) * (h / 100) * qty;
       const rate = Number(typeSelect.selectedOptions[0].dataset.rate || 1850);
       const model = modelSelect.value;
-      const modelLabel = model === "istanbul" ? "İstanbul (Keşif + Montaj)" : "Kargoyla Gönderim";
-      const extra = model === "kargo" ? 250 * qty : 0;
-      const total = Math.round(area * rate + extra);
+      const discount = model === "kargo" ? 0.85 : 1;
+      const price = Math.round(((w / 100) * (h / 100) * qty * rate) * discount);
 
-      areaOut.textContent = `${area.toFixed(2)} m²`;
-      modelOut.textContent = modelLabel;
-      priceOut.textContent = `${total.toLocaleString("tr-TR")} TL`;
-
-      const typeLabel = typeSelect.selectedOptions[0].textContent;
-      const loc = locationInput.value.trim() || (model === "istanbul" ? "İstanbul" : "Kargo");
-      const msg = `Merhaba Gülen Sineklik, ${modelLabel} için teklif almak istiyorum.\n• Çeşit: ${typeLabel}\n• Ölçü: ${w}x${h} cm (${qty} adet)\n• Konum: ${loc}\n• Tahmini Tutar: ${total.toLocaleString("tr-TR")} TL`;
-      waOrderBtn.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
-    }
-
-    document.querySelectorAll(".mode-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".mode-btn").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        modelSelect.value = btn.dataset.mode;
-        updateCalc();
+      items.push({
+        tag: tagInput.value.trim() || `Pencere ${items.length + 1}`,
+        typeLabel: typeSelect.selectedOptions[0].textContent,
+        w, h, qty,
+        modelLabel: model === "istanbul" ? "İstanbul (Montaj)" : "Kargo",
+        price
       });
+      renderBasket();
     });
 
-    [modelSelect, typeSelect, widthCm, heightCm, qtyInput, locationInput].forEach((el) => {
-      el.addEventListener("input", updateCalc);
-      el.addEventListener("change", updateCalc);
-    });
-
-    document.querySelectorAll(".faq-btn").forEach((btn) => {
+    document.querySelectorAll(".faq-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         const item = btn.closest(".faq-item");
-        const isOpen = item.classList.toggle("open");
-        btn.setAttribute("aria-expanded", String(isOpen));
-        btn.lastElementChild.textContent = isOpen ? "−" : "+";
+        const open = item.classList.toggle("open");
+        btn.setAttribute("aria-expanded", String(open));
+        btn.lastElementChild.textContent = open ? "−" : "+";
       });
     });
-
-    updateCalc();
   </script>
 </body>
 </html>
