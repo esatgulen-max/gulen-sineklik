@@ -1,14 +1,3 @@
-const PRICING_CONFIG = {
-  // İstanbul seçildiğinde kargo 0 TL; Kargo seçildiğinde aşağıdaki algoritma çalışır:
-  shipping: {
-    baseWindow: 300,        // 150 cm'ye kadar ilk ürün ana koli + ambalaj (TL)
-    baseDoor: 420,          // 151 - 225 cm arası kapı boyu ana koli + ambalaj (TL)
-    baseOversizeOrSteel: 550, // 225 cm üstü veya Çelik Kedi Teli kurulu kasa tabanı (TL)
-    extraWindowEach: 90,    // Aynı siparişteki her ek pencere farkı (TL)
-    extraDoorEach: 140      // Aynı siparişteki her ek kapı farkı (TL)
-  }
-};
-
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -246,10 +235,7 @@ const PRICING_CONFIG = {
       gap: 24px;
       align-items: center;
     }
-    .wizard-questions {
-      display: grid;
-      gap: 14px;
-    }
+    .wizard-questions { display: grid; gap: 14px; }
     .wiz-group {
       background: #f9fbfa;
       border: 1px solid var(--border);
@@ -263,11 +249,7 @@ const PRICING_CONFIG = {
       margin-bottom: 8px;
       display: block;
     }
-    .wiz-options {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .wiz-options { display: flex; flex-wrap: wrap; gap: 8px; }
     .wiz-chip {
       border: 1px solid var(--border);
       background: #fff;
@@ -294,12 +276,7 @@ const PRICING_CONFIG = {
       gap: 12px;
     }
     .wizard-result h3 { margin: 0; color: var(--primary); font-size: 1.25rem; }
-    .wizard-note {
-      margin: 0;
-      font-size: 0.92rem;
-      color: var(--muted);
-      line-height: 1.55;
-    }
+    .wizard-note { margin: 0; font-size: 0.92rem; color: var(--muted); line-height: 1.55; }
 
     /* ÇEŞİTLER & TAMİR BANNER */
     .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -411,7 +388,7 @@ const PRICING_CONFIG = {
     .hidden-feature { display: none !important; }
 
     .basket-items {
-      max-height: 260px;
+      max-height: 250px;
       overflow-y: auto;
       border-top: 1px solid var(--border);
       border-bottom: 1px solid var(--border);
@@ -428,7 +405,28 @@ const PRICING_CONFIG = {
       margin-bottom: 8px;
       font-size: 0.87rem;
     }
-    .basket-total { display: flex; justify-content: space-between; font-size: 1.1rem; font-weight: 800; margin-bottom: 8px; }
+    .basket-breakdown {
+      display: grid;
+      gap: 6px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .basket-breakdown-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .basket-total {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--primary);
+    }
     .btn-remove { background: transparent; border: 0; color: #dc2626; font-weight: 800; font-size: 1.2rem; cursor: pointer; }
 
     /* KARGO VE KUTU İÇERİĞİ */
@@ -440,47 +438,15 @@ const PRICING_CONFIG = {
       gap: 16px;
       margin-top: 24px;
     }
-    .box-card {
-      border-radius: var(--radius);
-      padding: 18px;
-    }
-    .box-card strong {
-      display: block;
-      color: var(--primary);
-      margin-bottom: 6px;
-      font-size: 1rem;
-    }
-    .box-card p {
-      margin: 0;
-      font-size: 0.89rem;
-      color: var(--muted);
-    }
+    .box-card { border-radius: var(--radius); padding: 18px; }
+    .box-card strong { display: block; color: var(--primary); margin-bottom: 6px; font-size: 1rem; }
+    .box-card p { margin: 0; font-size: 0.89rem; color: var(--muted); }
 
     /* MÜŞTERİ YORUMLARI */
-    .review-card {
-      border-radius: var(--radius);
-      display: flex;
-      flex-direction: column;
-    }
-    .review-photo {
-      width: 100%;
-      height: 220px;
-      object-fit: cover;
-      border-bottom: 1px solid var(--border);
-    }
-    .review-body {
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      flex: 1;
-    }
-    .review-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
+    .review-card { border-radius: var(--radius); display: flex; flex-direction: column; }
+    .review-photo { width: 100%; height: 220px; object-fit: cover; border-bottom: 1px solid var(--border); }
+    .review-body { padding: 18px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+    .review-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
     .reviewer { display: flex; align-items: center; gap: 10px; }
     .avatar {
       width: 40px;
@@ -625,7 +591,7 @@ const PRICING_CONFIG = {
 
           <div class="mode-switch" role="group" aria-label="Hizmet modeli seçimi">
             <button type="button" class="mode-btn active" data-mode="istanbul">İstanbul (Keşif + Montaj)</button>
-            <button type="button" class="mode-btn" data-mode="kargo">Kargoyla Gönderim (Ölçüye Özel)</button>
+            <button type="button" class="mode-btn" data-mode="kargo">Kargoyla Gönderim (+Kargo)</button>
           </div>
 
           <div style="display:flex; flex-wrap:wrap; gap:12px; margin-top:18px;">
@@ -860,7 +826,7 @@ const PRICING_CONFIG = {
       <div class="container">
         <div class="section-header">
           <h2>Çoklu Pencere Sepeti &amp; Ön Teklif Hesaplayıcı</h2>
-          <p class="section-sub">Model, tül kalitesi ve profil rengini seçerek pencerelerinizi sepete ekleyin; tek tıkla düzenli liste olarak WhatsApp’tan gönderin.</p>
+          <p class="section-sub">Model, tül kalitesi ve profil rengini seçerek pencerelerinizi sepete ekleyin; kargo veya İstanbul montaj toplamını anında görün.</p>
         </div>
 
         <div class="calc-container">
@@ -869,7 +835,7 @@ const PRICING_CONFIG = {
               <label>Hizmet Modeli
                 <select id="modelSelect">
                   <option value="istanbul">İstanbul (Keşif + Montaj)</option>
-                  <option value="kargo">Kargoyla Gönderim (Ölçüye Özel)</option>
+                  <option value="kargo">Kargoyla Gönderim (+Kargo Ücreti)</option>
                 </select>
               </label>
               <label>Oda / Pencere Adı
@@ -880,17 +846,17 @@ const PRICING_CONFIG = {
             <div class="form-row">
               <label>Sineklik Modeli
                 <select id="typeSelect">
-                  <option value="pileli" data-rate="1850">Pileli (Plise) Sineklik</option>
-                  <option value="menteseli" data-rate="1350">Menteşeli Sineklik</option>
-                  <option value="surgulu" data-rate="1750">Sürgülü Sineklik</option>
-                  <option value="stor" data-rate="1900">Stor Sineklik</option>
+                  <option value="pileli">Pileli (Plise) Sineklik</option>
+                  <option value="menteseli">Menteşeli Sineklik</option>
+                  <option value="surgulu">Sürgülü Sineklik</option>
+                  <option value="stor">Stor Sineklik</option>
                 </select>
               </label>
               <label>Tül Kalitesi
                 <select id="meshSelect">
-                  <option value="Standart Tül" data-mult="1">Standart Fiberglass Tül</option>
-                  <option value="Pet Kedi Tülü" data-mult="1.22">Yırtılmaz Pet Tül (Kedi Dostu)</option>
-                  <option value="Çelik/Alüminyum Kedi Teli + Kilit" data-mult="1.45">Çelik/Alüminyum Kedi Teli + Emniyet Kilidi</option>
+                  <option value="Standart Tül">Standart Fiberglass Tül</option>
+                  <option value="Pet Kedi Tülü">Yırtılmaz Pet Tül (Kedi Dostu)</option>
+                  <option value="Çelik/Alüminyum Kedi Teli + Kilit">Çelik/Alüminyum Kedi Teli + Emniyet Kilidi</option>
                 </select>
               </label>
             </div>
@@ -898,10 +864,10 @@ const PRICING_CONFIG = {
             <div class="form-row">
               <label>Profil (Çerçeve) Rengi
                 <select id="colorSelect">
-                  <option value="Beyaz">Beyaz</option>
-                  <option value="Antrasit Gri">Antrasit Gri</option>
-                  <option value="Altın Meşe (Ahşap)">Altın Meşe (Ahşap)</option>
-                  <option value="Kahverengi">Kahverengi</option>
+                  <option value="Beyaz">Beyaz (Standart)</option>
+                  <option value="Antrasit Gri">Antrasit Gri (+%10)</option>
+                  <option value="Kahverengi">Kahverengi (+%10)</option>
+                  <option value="Altın Meşe (Ahşap)">Altın Meşe / Ahşap (+%20)</option>
                   <option value="Fotoğrafta Belli">Diğer / Fotoğrafta Belli</option>
                 </select>
               </label>
@@ -951,12 +917,23 @@ const PRICING_CONFIG = {
               </div>
             </div>
 
+            <div class="basket-breakdown">
+              <div class="basket-breakdown-row">
+                <span>Ürünler Ara Toplamı</span>
+                <strong id="subTotalPrice" style="color:var(--text);">0 TL</strong>
+              </div>
+              <div class="basket-breakdown-row">
+                <span id="shippingLabel">Keşif &amp; Montaj / Kargo</span>
+                <strong id="shippingPrice" style="color:var(--primary);">0 TL</strong>
+              </div>
+            </div>
+
             <div class="basket-total">
-              <span>Tahmini Ön Toplam</span>
+              <span>Tahmini Genel Toplam</span>
               <span id="totalPrice">0 TL</span>
             </div>
             <p style="margin:0 0 14px; font-size:0.8rem; color:var(--muted);">
-              * Gösterilen tutar örnek birim fiyatlarla hesaplanan ön bilgilendirmedir. Net tutar profil rengi, kasa detayı ve kargo/montaj konumuna göre WhatsApp teyidinde kesinleşir.
+              * Gösterilen tutar örnek birim fiyatlarla hesaplanan ön bilgilendirmedir. Net tutar kasa detayı ve kargo/montaj konumuna göre WhatsApp teyidinde kesinleşir.
             </p>
 
             <a id="sendWaBtn" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener" style="width:100%; pointer-events:none; opacity:0.55;">
@@ -1093,7 +1070,7 @@ const PRICING_CONFIG = {
       <div class="container">
         <div class="section-header">
           <h2>Sıkça Sorulan Sorular</h2>
-          <p class="section-sub">Keşif, ölçü doğrulama, kedi güvenliği ve kargo süreciyle ilgili en çok sorulanlar.</p>
+          <p class="section-sub">Keşif, ölçü doğrulama, kedi güvenliği ve kargo ücretiyle ilgili en çok sorulanlar.</p>
         </div>
 
         <div class="faq-list">
@@ -1103,6 +1080,15 @@ const PRICING_CONFIG = {
             </button>
             <div class="faq-panel">
               Yerinde ölçü, keşif, sıfır montaj ve tül yenileme hizmetimiz şimdilik <strong>İstanbul</strong> genelindedir. Diğer iller için ölçüyü sizin aldığınız kargoyla gönderim modelimiz aktiftir.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>Kargo ücreti neye göre hesaplanıyor?</span><span>+</span>
+            </button>
+            <div class="faq-panel">
+              Sineklik kolilerinde kargo firmaları desi (hacim) hesabı uygular. Sistemimiz sepetteki en büyük parçayı ana koli kabul eder; aynı kutuya eklenen diğer pencereler için yeniden tam koli ücreti almaz, yalnızca küçük bir ilave desi farkı yansıtır.
             </div>
           </div>
 
@@ -1121,15 +1107,6 @@ const PRICING_CONFIG = {
             </button>
             <div class="faq-panel">
               Kesime geçmeden önce <strong>0535 455 38 76</strong> WhatsApp hattımızdan pencerenizin fotoğrafını ve şerit metreyle tuttuğunuz ölçüyü kontrol ediyoruz; uyumsuzluk görürsek birlikte düzeltiyoruz.
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-btn" aria-expanded="false">
-              <span>Kargoyla gelen sinekliği kendim takabilir miyim?</span><span>+</span>
-            </button>
-            <div class="faq-panel">
-              Evet. Küçük pencereler kurulu, büyük kapı sineklikleri ise kargoda eğilmemesi için köşe takozları geçmeli olarak gönderilir. Kutudan çıkan vidalarla şarjlı matkap veya yıldız tornavida kullanarak pencere kasasına kolayca sabitleyebilirsiniz.
             </div>
           </div>
 
@@ -1173,25 +1150,62 @@ const PRICING_CONFIG = {
 
   <script>
     // =========================================================================
-    // ÖZELLİK ANAHTARI: İleride bantlı montaj seçeneğini açmak istediğinizde
-    // aşağıdaki false değerini true yapmanız yeterlidir.
+    // 1. BABANIZIN FİYAT VE KARGO AYAR PANELİ (İleride sadece burayı değiştirin)
     // =========================================================================
-    const ENABLE_TAPE_MOUNT = false;
-    const WA_NUMBER = "905354553876";
+    const PRICING_CONFIG = {
+      whatsappNumber: "905354553876",
+      enableTapeMount: false,     // İleride bantlı montajı açmak için true yapın
+      minAreaM2: 0.85,            // Küçük camlar için alt metrekare sınırı (m²)
+      cargoProductDiscount: 0.90, // Kargolu üründe montaj düşülmüş ürün çarpanı (1.00 yaparsanız indirim kalkar)
+
+      // Sineklik Modelleri m² Taban Fiyatları (TL - Beyaz profil & Standart tül için)
+      baseRates: {
+        pileli: 1850,
+        menteseli: 1350,
+        surgulu: 1750,
+        stor: 1900
+      },
+
+      // Tül Kalitesi Çarpanları
+      meshMultipliers: {
+        "Standart Tül": 1.00,
+        "Pet Kedi Tülü": 1.25,
+        "Çelik/Alüminyum Kedi Teli + Kilit": 1.70
+      },
+
+      // Profil Rengi Çarpanları
+      colorMultipliers: {
+        "Beyaz": 1.00,
+        "Antrasit Gri": 1.10,
+        "Kahverengi": 1.10,
+        "Altın Meşe (Ahşap)": 1.20,
+        "Fotoğrafta Belli": 1.00
+      },
+
+      // Kargo & Korumalı Paketleme Algoritması (TL)
+      shipping: {
+        baseWindow: 300,          // 150 cm'ye kadar ilk pencere ana koli + ambalaj
+        baseDoor: 420,            // 151 - 225 cm arası kapı boyu ana koli + ambalaj
+        baseOversizeOrSteel: 550, // 225 cm üstü veya Çelik Kedi Teli (kurulu/ağır kasa) tabanı
+        extraWindowEach: 90,      // Aynı siparişteki her ilave pencere desi farkı
+        extraDoorEach: 140,       // Aynı siparişteki her ilave kapı desi farkı
+        freeShippingThreshold: 0  // Örn: 12000 yazarsanız 12.000 TL üstü kargo 0 TL olur; 0 kalırsa her zaman +kargo yansır
+      }
+    };
 
     const mountOptionRow = document.getElementById("mountOptionRow");
     const mountSelect = document.getElementById("mountSelect");
     const modelSelect = document.getElementById("modelSelect");
 
     function syncTapeMountVisibility() {
-      if (ENABLE_TAPE_MOUNT && modelSelect.value === "kargo") {
+      if (PRICING_CONFIG.enableTapeMount && modelSelect.value === "kargo") {
         mountOptionRow.classList.remove("hidden-feature");
       } else {
         mountOptionRow.classList.add("hidden-feature");
       }
     }
 
-    // 1. USTA KARAR SİHİRBAZI MANTIĞI
+    // 2. USTA KARAR SİHİRBAZI
     const wizState = { area: "pencere", shutter: "yok", pet: "yok" };
     let wizRecommendation = { model: "pileli", meshIndex: 0 };
 
@@ -1201,7 +1215,7 @@ const PRICING_CONFIG = {
 
       if (wizState.pet === "var" && wizState.shutter === "yok" && wizState.area !== "surme") {
         wizTitle.textContent = "Kilitli Menteşeli Sineklik + Çelik/Alüminyum Kedi Teli";
-        wizDesc.textContent = "Kediler pileli tüllerin alt kenarını patisiyle esnetebildiği için dış önü açık pencere ve balkon kapılarında en güvenli çözüm emniyet kilitli menteşeli kedi sinekliğidir.";
+        wizDesc.textContent = "Kediler pileli tüllerin alt kenarını patisiyle esnetebildiği için dış önü açık pencere ve balkon kapılarında genellikle emniyet kilitli menteşeli kedi sinekliği daha güvenli sonuç verir.";
         wizRecommendation = { model: "menteseli", meshIndex: 2 };
       } else if (wizState.pet === "var" && (wizState.shutter === "var" || wizState.area === "surme")) {
         wizTitle.textContent = wizState.area === "surme" ? "Sürgülü Sineklik + Yırtılmaz Pet Kedi Tülü" : "İnce Seri Pileli Sineklik + Yırtılmaz Pet Kedi Tülü";
@@ -1209,15 +1223,15 @@ const PRICING_CONFIG = {
         wizRecommendation = { model: wizState.area === "surme" ? "surgulu" : "pileli", meshIndex: 1 };
       } else if (wizState.shutter === "var") {
         wizTitle.textContent = "İnce Seri Pileli (Plise) Sineklik";
-        wizDesc.textContent = "Panjur rayı veya korkuluk dışa açılımı engellediği için pencere ile panjur arasındaki dar boşluğa çalışan ince seri pileli model en uyumlu çözümdür.";
+        wizDesc.textContent = "Panjur rayı veya korkuluk dışa açılımı engellediği için pencere ile panjur arasındaki dar boşluğa çalışan ince seri pileli model uyumlu çözümdür.";
         wizRecommendation = { model: "pileli", meshIndex: 0 };
       } else if (wizState.area === "surme") {
         wizTitle.textContent = "Raylı Sürgülü veya Çift Açılır Pileli Sineklik";
-        wizDesc.textContent = "Geniş sürme doğramalarda kanat hareketini engellemeyen raylı sürgülü veya ortadan birleşen duble pileli sistem en rahat kullanımı sunar.";
+        wizDesc.textContent = "Geniş sürme doğramalarda kanat hareketini engellemeyen raylı sürgülü veya ortadan birleşen duble pileli sistem rahat kullanım sunar.";
         wizRecommendation = { model: "surgulu", meshIndex: 0 };
       } else if (wizState.area === "balkon") {
         wizTitle.textContent = "Pileli (Akordiyon) Kapı Sinekliği";
-        wizDesc.textContent = "Dar balkonlarda kapı kanadı dışarı çarpmasın ve çamaşırlık/masa kullanımını daraltmasın diye kendi içinde katlanan pileli kapı sinekliği tavsiye edilir.";
+        wizDesc.textContent = "Dar balkonlarda kapı kanadı dışarı çarpmasın ve alanı daraltmasın diye kendi içinde katlanan pileli kapı sinekliği tavsiye edilir.";
         wizRecommendation = { model: "pileli", meshIndex: 0 };
       } else {
         wizTitle.textContent = "Pileli veya Menteşeli Sineklik (Standart Tül)";
@@ -1259,7 +1273,7 @@ const PRICING_CONFIG = {
       document.getElementById("teklif").scrollIntoView({ behavior: "smooth" });
     });
 
-    // 2. ÖRNEKLİ ÖLÇÜ REHBERİ SEKMELERİ
+    // 3. ÖRNEKLİ ÖLÇÜ REHBERİ SEKMELERİ
     const examples = {
       pencere: {
         title: "Standart PVC Pencere Ölçümü",
@@ -1321,7 +1335,48 @@ const PRICING_CONFIG = {
       document.getElementById("teklif").scrollIntoView({ behavior: "smooth" });
     });
 
-    // 3. HİZMET MODELİ & SEPET HESAPLAYICI
+    // 4. KARGO ÜCRETİ HESAPLAMA ALGORİTMASI
+    function calculateShippingFee(basketList, subTotal) {
+      const cargoItems = basketList.filter(it => it.model === "kargo");
+      if (!cargoItems.length) return 0;
+
+      const cfg = PRICING_CONFIG.shipping;
+      if (cfg.freeShippingThreshold > 0 && subTotal >= cfg.freeShippingThreshold) {
+        return 0;
+      }
+
+      const units = [];
+      cargoItems.forEach(it => {
+        const maxEdge = Math.max(it.w, it.h);
+        const isSteel = it.mesh.includes("Çelik");
+        for (let k = 0; k < it.qty; k++) {
+          units.push({ maxEdge, isSteel });
+        }
+      });
+
+      units.sort((a, b) => {
+        const rank = u => (u.isSteel || u.maxEdge > 225) ? 3 : (u.maxEdge > 150 ? 2 : 1);
+        return rank(b) - rank(a) || b.maxEdge - a.maxEdge;
+      });
+
+      const first = units[0];
+      let fee = 0;
+      if (first.isSteel || first.maxEdge > 225) {
+        fee = cfg.baseOversizeOrSteel;
+      } else if (first.maxEdge > 150) {
+        fee = cfg.baseDoor;
+      } else {
+        fee = cfg.baseWindow;
+      }
+
+      for (let i = 1; i < units.length; i++) {
+        fee += units[i].maxEdge > 150 ? cfg.extraDoorEach : cfg.extraWindowEach;
+      }
+
+      return Math.round(fee);
+    }
+
+    // 5. SEPET VE WHATSAPP ÇIKTISI
     document.querySelectorAll(".mode-btn").forEach(btn => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".mode-btn").forEach(b => b.classList.remove("active"));
@@ -1337,26 +1392,35 @@ const PRICING_CONFIG = {
     const items = [];
     const basketItems = document.getElementById("basketItems");
     const basketCount = document.getElementById("basketCount");
-    const totalPrice = document.getElementById("totalPrice");
+    const subTotalPriceEl = document.getElementById("subTotalPrice");
+    const shippingLabelEl = document.getElementById("shippingLabel");
+    const shippingPriceEl = document.getElementById("shippingPrice");
+    const totalPriceEl = document.getElementById("totalPrice");
     const sendWaBtn = document.getElementById("sendWaBtn");
 
     function renderBasket() {
       if (!items.length) {
         basketItems.innerHTML = `<div style="text-align:center; color:var(--muted); padding:20px 0; font-size:0.92rem;">Henüz pencere eklenmedi. Soldaki formdan ölçü girip <strong>Sepete Ekle</strong> butonuna basın.</div>`;
         basketCount.textContent = "0 Ürün";
-        totalPrice.textContent = "0 TL";
+        subTotalPriceEl.textContent = "0 TL";
+        shippingLabelEl.textContent = "Keşif & Montaj / Kargo";
+        shippingPriceEl.textContent = "0 TL";
+        totalPriceEl.textContent = "0 TL";
         sendWaBtn.style.pointerEvents = "none";
         sendWaBtn.style.opacity = "0.55";
         return;
       }
 
-      let total = 0;
+      let subTotal = 0;
       let qtySum = 0;
+      let hasCargo = false;
       basketItems.innerHTML = "";
 
       items.forEach((it, idx) => {
-        total += it.price;
+        subTotal += it.price;
         qtySum += it.qty;
+        if (it.model === "kargo") hasCargo = true;
+
         const mountNote = it.mountType ? ` | ${it.mountType}` : "";
         const row = document.createElement("div");
         row.className = "basket-item";
@@ -1375,8 +1439,21 @@ const PRICING_CONFIG = {
         basketItems.appendChild(row);
       });
 
+      const shippingFee = calculateShippingFee(items, subTotal);
+      const grandTotal = subTotal + shippingFee;
+
       basketCount.textContent = `${qtySum} Ürün`;
-      totalPrice.textContent = `${total.toLocaleString("tr-TR")} TL`;
+      subTotalPriceEl.textContent = `${subTotal.toLocaleString("tr-TR")} TL`;
+
+      if (hasCargo) {
+        shippingLabelEl.textContent = "Kargo & Korumalı Paketleme";
+        shippingPriceEl.textContent = shippingFee > 0 ? `+${shippingFee.toLocaleString("tr-TR")} TL` : "Ücretsiz";
+      } else {
+        shippingLabelEl.textContent = "İstanbul Keşif & Montaj";
+        shippingPriceEl.textContent = "Dahil";
+      }
+
+      totalPriceEl.textContent = `${grandTotal.toLocaleString("tr-TR")} TL`;
 
       const locText = cityInput.value.trim() ? `\nKonum / İlçe: ${cityInput.value.trim()}` : "";
       let msg = `Merhaba Gülen Sineklik, web sitenizden fiyat teklifi almak istiyorum:${locText}\n\n`;
@@ -1384,9 +1461,14 @@ const PRICING_CONFIG = {
         const mountText = it.mountType ? `, ${it.mountType}` : "";
         msg += `${i + 1}) ${it.tag}: ${it.typeLabel} (${it.mesh}) - ${it.w}x${it.h} cm, ${it.color}, ${it.qty} adet [${it.modelLabel}${mountText}] ~ ${it.price.toLocaleString("tr-TR")} TL\n`;
       });
-      msg += `\nTahmini Ön Toplam: ${total.toLocaleString("tr-TR")} TL\nUygun olduğunuzda net fiyat ve ölçü teyidi için dönüş yapabilir misiniz?`;
 
-      sendWaBtn.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+      msg += `\nÜrünler Ara Toplamı: ${subTotal.toLocaleString("tr-TR")} TL`;
+      if (hasCargo) {
+        msg += `\nTahmini Kargo & Korumalı Paketleme: +${shippingFee.toLocaleString("tr-TR")} TL`;
+      }
+      msg += `\nTahmini Genel Toplam: ${grandTotal.toLocaleString("tr-TR")} TL\n\nUygun olduğunuzda net fiyat ve ölçü teyidi için dönüş yapabilir misiniz?`;
+
+      sendWaBtn.href = `https://wa.me/${PRICING_CONFIG.whatsappNumber}?text=${encodeURIComponent(msg)}`;
       sendWaBtn.style.pointerEvents = "auto";
       sendWaBtn.style.opacity = "1";
     }
@@ -1400,21 +1482,24 @@ const PRICING_CONFIG = {
       const w = Math.max(20, Number(widthCm.value) || 0);
       const h = Math.max(20, Number(heightCm.value) || 0);
       const qty = Math.max(1, Number(qtyInput.value) || 1);
-      const baseRate = Number(typeSelect.selectedOptions[0].dataset.rate || 1850);
-      const meshMult = Number(meshSelect.selectedOptions[0].dataset.mult || 1);
+      const typeKey = typeSelect.value;
+
+      const baseRate = PRICING_CONFIG.baseRates[typeKey] || 1850;
+      const meshMult = PRICING_CONFIG.meshMultipliers[meshSelect.value] || 1;
+      const colorMult = PRICING_CONFIG.colorMultipliers[colorSelect.value] || 1;
       const model = modelSelect.value;
 
-      const areaEach = Math.max(0.5, (w / 100) * (h / 100));
-      const discount = model === "kargo" ? 0.88 : 1;
+      const areaEach = Math.max(PRICING_CONFIG.minAreaM2, (w / 100) * (h / 100));
+      const discount = model === "kargo" ? PRICING_CONFIG.cargoProductDiscount : 1.00;
 
       let mountExtra = 0;
       let mountType = "";
-      if (ENABLE_TAPE_MOUNT && model === "kargo") {
+      if (PRICING_CONFIG.enableTapeMount && model === "kargo") {
         mountExtra = Number(mountSelect.selectedOptions[0].dataset.extra || 0) * qty;
         mountType = mountSelect.value;
       }
 
-      const price = Math.round(areaEach * qty * baseRate * meshMult * discount + mountExtra);
+      const price = Math.round(areaEach * qty * baseRate * meshMult * colorMult * discount + mountExtra);
 
       items.push({
         tag: tagInput.value.trim() || `Pencere ${items.length + 1}`,
@@ -1422,6 +1507,7 @@ const PRICING_CONFIG = {
         mesh: meshSelect.value,
         color: colorSelect.value,
         w, h, qty,
+        model,
         modelLabel: model === "istanbul" ? "İstanbul Montaj" : "Kargo",
         mountType,
         price
