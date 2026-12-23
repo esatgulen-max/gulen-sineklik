@@ -1,3 +1,14 @@
+const PRICING_CONFIG = {
+  // İstanbul seçildiğinde kargo 0 TL; Kargo seçildiğinde aşağıdaki algoritma çalışır:
+  shipping: {
+    baseWindow: 300,        // 150 cm'ye kadar ilk ürün ana koli + ambalaj (TL)
+    baseDoor: 420,          // 151 - 225 cm arası kapı boyu ana koli + ambalaj (TL)
+    baseOversizeOrSteel: 550, // 225 cm üstü veya Çelik Kedi Teli kurulu kasa tabanı (TL)
+    extraWindowEach: 90,    // Aynı siparişteki her ek pencere farkı (TL)
+    extraDoorEach: 140      // Aynı siparişteki her ek kapı farkı (TL)
+  }
+};
+
 <!DOCTYPE html>
 <html lang="tr">
 <head>
